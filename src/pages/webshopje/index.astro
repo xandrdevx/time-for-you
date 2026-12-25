@@ -1,0 +1,46 @@
+---
+import { Image } from 'astro:assets';
+import '../../styles/webshop.css';
+import SubPageLayout from '../../layouts/SubPageLayout.astro';
+import { SHOP_CONTENT, SHOP_IMAGE_WIDTHS } from '../../config/shopContent';
+import { findContentImage } from '../../lib/contentImages';
+import { buildShopCategoryPath, SHOP_CATEGORIES } from '../../lib/shopCatalog';
+import { buildSitePath } from '../../lib/sitePaths';
+
+const SINGLE_PRODUCT_COUNT = 1;
+
+function buildProductCountLabel(productCount: number): string {
+  const { single, multiple } = SHOP_CONTENT.productCountLabels;
+  return `${productCount} ${productCount === SINGLE_PRODUCT_COUNT ? single : multiple}`;
+}
+---
+
+<SubPageLayout title={SHOP_CONTENT.pageHeading} bannerKey="shop">
+  <ul class="shop-grid">
+    {
+      SHOP_CATEGORIES.map((category) => {
+        const image = findContentImage(category.imagePath);
+        return (
+          <li class="shop-card">
+            <a class="shop-card__article shop-card__article--link" href={buildSitePath(buildShopCategoryPath(category.slug))}>
+              {image && (
+                <Image
+                  class="shop-card__image"
+                  src={image}
+                  alt=""
+                  width={SHOP_IMAGE_WIDTHS.card}
+                  height={SHOP_IMAGE_WIDTHS.card}
+                  fit="contain"
+                />
+              )}
+              <span class="shop-card__body">
+                <span class="shop-card__title">{category.name}</span>
+                <span class="shop-card__stock">{buildProductCountLabel(category.products.length)}</span>
+              </span>
+            </a>
+          </li>
+        );
+      })
+    }
+  </ul>
+</SubPageLayout>

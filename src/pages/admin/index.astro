@@ -1,0 +1,53 @@
+---
+import BackofficeLayout from '../../layouts/BackofficeLayout.astro';
+import { BACKOFFICE_CONTENT } from '../../config/backofficeConfig';
+import { BACKOFFICE_SHOP_PATH, buildBackofficeSectionPath } from '../../lib/backoffice/backofficePaths';
+import { readFieldValue } from '../../lib/editableContent/contentFields';
+import { groupEditableSections, type EditableSection } from '../../lib/editableContent/editableContentRegistry';
+import { buildSitePath } from '../../lib/sitePaths';
+
+// The backoffice reads the database on every request, so it is never prerendered
+export const prerender = false;
+
+function countChangedFields(section: EditableSection): number {
+  return section.fields.filter((field) => readFieldValue(field) !== field.defaultValue).length;
+}
+---
+
+<BackofficeLayout heading={BACKOFFICE_CONTENT.textsHeading} intro={BACKOFFICE_CONTENT.textsIntro}>
+  {
+    groupEditableSections().map(({ groupLabel, sections }) => (
+      <section class="backoffice-group">
+        <h2 class="backoffice-group__heading">{groupLabel}</h2>
+        <ul class="backoffice-group__list">
+          {sections.map((section) => {
+            const changedFieldCount = countChangedFields(section);
+            return (
+              <li>
+                <a class="backoffice-group__link" href={buildSitePath(buildBackofficeSectionPath(section.slug))}>
+                  <span>{section.label}</span>
+                  {changedFieldCount > 0 && (
+                    <span class="backoffice-group__badge">
+                      {changedFieldCount} {BACKOFFICE_CONTENT.changedLabel}
+                    </span>
+                  )}
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))
+  }
+
+  <section class="backoffice-group">
+    <h2 class="backoffice-group__heading">{BACKOFFICE_CONTENT.shopHeading}</h2>
+    <ul class="backoffice-group__list">
+      <li>
+        <a class="backoffice-group__link" href={buildSitePath(BACKOFFICE_SHOP_PATH)}>
+          <span>{BACKOFFICE_CONTENT.shopLinkLabel}</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+</BackofficeLayout>

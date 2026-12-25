@@ -1,0 +1,72 @@
+---
+import { Image } from 'astro:assets';
+import '../styles/treatments.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
+import PageBanner from '../components/PageBanner.astro';
+import { TREATMENT_CARD_IMAGE, TREATMENTS_BANNER, TREATMENTS_CONTENT } from '../config/treatmentsContent';
+import { formatRoundPrice } from '../lib/priceFormatting';
+import { getTreatmentCards } from '../lib/treatmentCards';
+---
+
+<BaseLayout title={TREATMENTS_CONTENT.pageHeading}>
+  {
+    TREATMENTS_BANNER && (
+      <PageBanner
+        image={TREATMENTS_BANNER.image}
+        altText={TREATMENTS_BANNER.altText}
+        focus={TREATMENTS_BANNER.focus}
+      />
+    )
+  }
+
+  <section class="treatments">
+    <div class="treatments__panel">
+      <header class="treatments__intro">
+        <h1 class="treatments__heading">{TREATMENTS_CONTENT.pageHeading}</h1>
+        <p class="treatments__subheading">{TREATMENTS_CONTENT.subheading}</p>
+      </header>
+
+      <ul class="treatments__grid">
+        {
+          getTreatmentCards().map((treatment) => (
+            <li class="treatment-card">
+              <article class="treatment-card__article">
+                {treatment.image && (
+                  <Image
+                    class="treatment-card__image"
+                    src={treatment.image}
+                    alt={treatment.imageAltText}
+                    width={TREATMENT_CARD_IMAGE.width}
+                    height={TREATMENT_CARD_IMAGE.height}
+                    fit="cover"
+                  />
+                )}
+                <div class="treatment-card__body">
+                  <h2 class="treatment-card__title">{treatment.title}</h2>
+                  <div class="treatment-card__reveal">
+                    <div class="treatment-card__reveal-content">
+                      <p class="treatment-card__summary">{treatment.summary}</p>
+                      <div class="treatment-card__actions">
+                        <a class="button button--light treatment-card__link" href={treatment.readMorePath}>
+                          {TREATMENTS_CONTENT.readMoreLabel}
+                          <span class="visually-hidden">: {treatment.title}</span>
+                        </a>
+                        <p class="treatment-card__price">
+                          <span class="visually-hidden">{TREATMENTS_CONTENT.priceLabel}: </span>
+                          {formatRoundPrice(treatment.priceInCents)}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <NewsletterSignup />
+</BaseLayout>

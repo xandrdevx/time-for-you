@@ -1,0 +1,24 @@
+// Cloudflare Worker configuration. The Astro Cloudflare adapter adds the entry point and the static assets
+// binding itself; this file only declares what the site needs on top of that.
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "time-for-you",
+	"compatibility_date": "2026-06-01",
+	"d1_databases": [
+		{
+			// Editable site content, shop prices and stock. Locally the database lives in `.wrangler/state`.
+			"binding": "DATABASE",
+			"database_id": "ed11cfa3-4166-460b-9e75-45034e3ad897",
+			// Only used when the build runs with USE_REMOTE_DATABASE=true (see astro.config.mjs): the pages are
+			// then prerendered with the texts of the live database instead of the local one.
+			"remote": true,
+			"database_name": "time-for-you",
+			"migrations_dir": "database/migrations"
+		},
+		{
+			"binding": "time_for_you",
+			"database_name": "time-for-you",
+			"database_id": "ed11cfa3-4166-460b-9e75-45034e3ad897"
+		}
+	]
+}

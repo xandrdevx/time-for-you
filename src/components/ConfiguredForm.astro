@@ -1,0 +1,25 @@
+---
+import '../styles/forms.css';
+import FormField from './FormField.astro';
+import type { FormDefinition } from '../types/formTypes';
+
+// A complete form card rendered from a form definition in `src/config/`.
+interface Props {
+  form: FormDefinition;
+}
+
+const { form } = Astro.props;
+const headingId = `${form.id}-heading`;
+---
+
+<section class="form-card" id={form.id} aria-labelledby={headingId}>
+  <h2 class="form-card__heading" id={headingId}>{form.heading}</h2>
+  <p class="form-card__intro">{form.intro}</p>
+
+  <!-- UI only for now: submission handling (Cloudflare Worker) comes in a later task. -->
+  <form class="form-card__form" method="post" action="#">
+    {form.fields.map((field) => <FormField field={field} formId={form.id} />)}
+    {form.notes.map((note) => <p class="form-card__note">{note}</p>)}
+    <button class="button form-card__submit" type="submit">{form.submitLabel}</button>
+  </form>
+</section>

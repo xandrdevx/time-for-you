@@ -1,0 +1,5 @@
+/* A treatment's own page and its "Extra info" page: one readable column of text and photos. */
+
+.treatment-detail {
+  font-size: clamp(1rem, 2.6vw, 1.125rem);
+}

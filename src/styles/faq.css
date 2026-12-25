@@ -1,0 +1,56 @@
+/* FAQ: expandable questions (details/summary), so it works without JavaScript. */
+
+.faq-list {
+  --faq-list-max-width: 46rem;
+
+  display: grid;
+  gap: var(--space-3);
+  max-width: var(--faq-list-max-width);
+  margin: 0 auto;
+}
+
+.faq-item {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+}
+
+.faq-item__question {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--tap-target-size);
+  padding: var(--space-3) var(--space-4);
+  font-family: var(--font-heading);
+  font-size: clamp(1.0625rem, 3vw, 1.25rem);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item__question::-webkit-details-marker {
+  display: none;
+}
+
+/* Plus sign that turns into a minus sign while the answer is open */
+.faq-item__question::after {
+  content: '+';
+  flex-shrink: 0;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--block-teal);
+}
+
+.faq-item[open] > .faq-item__question::after {
+  content: '\2212';
+}
+
+.faq-item__answer {
+  padding: 0 var(--space-4) var(--space-3);
+}
+
+/* Answers use the full width of the card instead of the centred reading column */
+.faq-item__answer .content-blocks {
+  max-width: none;
+}

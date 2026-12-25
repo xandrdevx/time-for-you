@@ -1,0 +1,51 @@
+---
+import type { GetStaticPaths } from 'astro';
+import '../../../styles/treatment-detail.css';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import ContentBlocks from '../../../components/ContentBlocks.astro';
+import { CONTACT_PAGE } from '../../../config/siteConfig';
+import { TREATMENT_DETAIL_CONTENT } from '../../../config/treatmentDetailContent';
+import { TREATMENTS, TREATMENTS_CONTENT } from '../../../config/treatmentsContent';
+import { formatRoundPrice } from '../../../lib/priceFormatting';
+import { buildSitePath } from '../../../lib/sitePaths';
+import { buildTreatmentExtraInfoPath, TREATMENT_PAGES, TREATMENTS_PATH } from '../../../lib/treatmentPages';
+import type { TreatmentPage } from '../../../types/contentTypes';
+
+export const getStaticPaths = (() =>
+  TREATMENT_PAGES.map((treatmentPage) => ({
+    params: { treatment: treatmentPage.slug },
+    props: { treatmentPage },
+  }))) satisfies GetStaticPaths;
+
+interface Props {
+  treatmentPage: TreatmentPage;
+}
+
+const { treatmentPage } = Astro.props;
+const hasExtraInfo = treatmentPage.extraInfo.blocks.length > 0;
+
+// The price is kept with the treatment card data, so both places always show the same amount
+const treatment = TREATMENTS.find((candidate) => candidate.detailSlug === treatmentPage.slug);
+const priceLine = treatment && `${TREATMENTS_CONTENT.priceLabel}: ${formatRoundPrice(treatment.priceInCents)}`;
+---
+
+<SubPageLayout title={treatmentPage.title} intro={priceLine} bannerKey="treatmentDetail">
+  <a class="sub-page__back-link" slot="before-heading" href={buildSitePath(TREATMENTS_PATH)}>
+    ← {TREATMENT_DETAIL_CONTENT.backToTreatmentsLabel}
+  </a>
+
+  <div class="treatment-detail">
+    <ContentBlocks blocks={treatmentPage.blocks} />
+  </div>
+
+  <p class="sub-page__actions">
+    <a class="button" href={buildSitePath(CONTACT_PAGE.path)}>{TREATMENT_DETAIL_CONTENT.questionLabel}</a>
+    {
+      hasExtraInfo && (
+        <a class="button button--outline" href={buildSitePath(buildTreatmentExtraInfoPath(treatmentPage.slug))}>
+          {TREATMENT_DETAIL_CONTENT.extraInfoLabel}
+        </a>
+      )
+    }
+  </p>
+</SubPageLayout>

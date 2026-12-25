@@ -1,0 +1,53 @@
+/* Contacteer mij: the two forms stacked, with the contact details in a mint block beside them on desktop. */
+
+.contact {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.contact__forms {
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.contact__details {
+  padding: var(--space-4);
+  border-radius: var(--radius-medium);
+  background: var(--block-mint-light);
+}
+
+.contact__details-heading {
+  font-size: clamp(1.25rem, 3.5vw, 1.5rem);
+}
+
+.contact__details-list {
+  margin: 0;
+}
+
+.contact__details-list dt {
+  font-weight: 600;
+}
+
+.contact__details-list dd {
+  margin: 0 0 var(--space-3);
+  overflow-wrap: anywhere;
+}
+
+.contact__details-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-target-size);
+}
+
+@media (min-width: 64rem) {
+  .contact {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+
+  .contact__details {
+    position: sticky;
+    top: var(--space-4);
+  }
+}

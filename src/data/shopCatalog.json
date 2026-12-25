@@ -1,0 +1,2533 @@
+[
+  {
+    "slug": "olieen",
+    "name": "Olieën",
+    "imagePath": "webshop/categorie-olieen.png",
+    "introBlocks": [
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Waar verlang je op dit moment naar?"
+      },
+      {
+        "type": "paragraph",
+        "html": "Soms weet je meteen welke geur je aanspreekt. Soms zoek je vooral een sfeer die past bij jouw moment: bloemig en zacht, warm en houtachtig, of liever puur en zonder toegevoegde geur."
+      },
+      {
+        "type": "paragraph",
+        "html": "De Time For You-collectie bestaat uit pure jojobaolie en zeven geurblends op basis van jojoba. Onderstaand overzicht helpt je kiezen vanuit je eigen voorkeur. De omschrijvingen verwijzen naar sfeer en geurbeleving; hoe je een geur ervaart, is persoonlijk."
+      },
+      {
+        "type": "table",
+        "headerRow": [
+          "Als je verlangt naar…",
+          "Ontdek deze olie"
+        ],
+        "rows": [
+          [
+            "Eenvoud en een puur verzorgingsmoment, zonder toegevoegde geur",
+            "<strong>JOJOBA</strong> – pure jojobaolie"
+          ],
+          [
+            "Een bloemig moment met een fris, groen accent",
+            "<strong>JOBAGER</strong> – jojoba met geranium"
+          ],
+          [
+            "Zachtheid en een vleugje romantiek",
+            "<strong>JOBARO</strong> – jojoba met roos"
+          ],
+          [
+            "Een warm, houtachtig moment met een aards karakter",
+            "<strong>JOBACED</strong> – jojoba met cederhout"
+          ],
+          [
+            "Een rustig avondritueel met een vertrouwde, kruidige bloemengeur",
+            "<strong>JOBALAV</strong> – jojoba met lavendel"
+          ],
+          [
+            "Een moment van verstilling met een zachte, warme houtgeur",
+            "<strong>JOBASAN</strong> – jojoba met sandelhout"
+          ],
+          [
+            "Een sensuele sfeer met een volle, zoete bloemengeur",
+            "<strong>JOBAYLA</strong> – jojoba met ylang-ylang"
+          ],
+          [
+            "Een bijzonder ritueel met een mysterieuze, bloemige geur",
+            "<strong>JOBALOT</strong> – jojoba met blauwe lotus"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "html": "Ontdek de geuromschrijving, ingrediënten en gebruiksinformatie bij de afzonderlijke producten. Tijdens een sessie kun je de geuren verkennen en kiezen welke jou op dat moment aanspreekt."
+      }
+    ],
+    "products": [
+      {
+        "slug": "joba",
+        "name": "Jojoba - 100ml",
+        "priceInCents": 1500,
+        "stockCount": null,
+        "imagePath": "webshop/joba.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/jojoba-bottom-ornament.png",
+                "altText": "Botanische jojoba-illustratie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een verzorgende olie met pure jojoba"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba is één van de meest geliefde natuurlijke basisoliën in huidverzorging. Gewonnen uit de zaden van de jojobastruik wordt ze vaak “olie” genoemd, hoewel jojoba technisch gezien eigenlijk een vloeibare was is. Haar bijzondere samenstelling vertoont verwantschap met de natuurlijke lipiden van onze huid."
+              },
+              {
+                "type": "paragraph",
+                "html": "Dat maakt jojoba bijzonder aangenaam in gebruik. Ze voelt zacht en licht aan, laat de huid soepel aanvoelen en geeft een verzorgd gevoel zonder zwaar of vet aan te voelen. Door haar zachte karakter wordt jojoba vaak gewaardeerd in de verzorging van een droge of kwetsbaar aanvoelende huid."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jojoba als dragende basis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba vormt de basis van de andere oliën binnen de Time For You-collectie. Ze werd niet toevallig gekozen: haar zachte karakter, aangename huidgevoel en veelzijdigheid maken haar bijzonder geschikt als pure verzorgende olie."
+              },
+              {
+                "type": "paragraph",
+                "html": "Ook zonder toevoegingen heeft jojoba alles in zich om van een eenvoudig verzorgingsmoment iets aangenaams te maken. Een kleine hoeveelheid op de huid, rustig aangebracht met aandacht, volstaat om haar zachte en soepele karakter te ervaren."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie om te verzorgen.<br>Om de huid zacht en soepel te houden.<br>Om met aandacht aan te brengen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een klein ritueel van pure verzorging."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/jojoba-bottom-ornament.png",
+                "altText": "Botanische jojoba-illustratie"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba wordt pas bereid bij bestelling. Houd daarom rekening met een korte verwerkingstijd vóór verzending."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lila-lotusornament-met-sierlijke-details-1.png",
+                "altText": "Gouden en lila lotusornament"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "De spirituele betekenis van jojoba"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen moderne spirituele beschrijvingen wordt jojoba verbonden met <strong>harmonie, zelfliefde, innerlijke kracht en bescherming</strong>. De bijzondere woestijnplant symboliseert het vermogen om trouw te blijven aan jezelf, ook wanneer het leven je voor uitdagingen stelt."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Harmonie en innerlijk evenwicht</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Omdat de vloeibare was van jojoba overeenkomsten vertoont met de natuurlijke vetstoffen van onze huid, kan ze symbolisch worden gezien als <em>de spiegel van de ziel</em>: een uitnodiging om jezelf te herkennen en te aanvaarden zoals je bent."
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba herinnert aan het evenwicht tussen geven en ontvangen, tussen zachtheid en kracht. Innerlijke harmonie ontstaat soms juist wanneer je ophoudt iets van jezelf te verwachten en eenvoudig jezelf mag zijn."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Veerkracht, zelfliefde en bescherming</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "De jojobaplant groeit in de droge woestijn en blijft ondanks moeilijke omstandigheden voortbestaan. Daarom kan ze symbool staan voor <strong>geduld, doorzettingsvermogen en innerlijke kracht</strong>. Een herinnering dat ook na moeilijke momenten nieuwe groei mogelijk blijft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen spirituele interpretaties verwijst bescherming naar het koesteren van je eigen ruimte en grenzen. Jojoba nodigt uit om liefdevol voor anderen te zorgen, zonder daarbij je eigen behoeften en gevoelens uit het oog te verliezen."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Jojoba en de sterrenbeelden</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "In bepaalde moderne esoterische beschrijvingen wordt jojoba symbolisch verbonden met <strong>de maan en het element water</strong>. Vanuit die beeldspraak sluiten <strong>Kreeft</strong>, met haar behoefte aan geborgenheid, <strong>Schorpioen</strong>, met haar veerkracht, en <strong>Vissen</strong>, met haar gevoeligheid en intuïtie, mooi bij de betekenis van jojoba aan."
+              },
+              {
+                "type": "paragraph",
+                "html": "De gouden kleur van jojoba roept daarnaast de symboliek van de <strong>zonnevlecht</strong> op, verbonden met eigenwaarde en zelfvertrouwen. Ook het sterrenbeeld <strong>Leeuw</strong> vormt daardoor een mooie symbolische verwantschap. Dit zijn interpretaties, geen vaststaande astrologische toewijzingen aan jojoba."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Een moment voor jezelf</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Met JOJOBA kan een eenvoudig verzorgingsmoment uitgroeien tot een klein ritueel van aandacht. Een ogenblik waarin je bewust vertraagt, stil wordt en opnieuw ruimte maakt voor jezelf."
+              },
+              {
+                "type": "paragraph",
+                "html": "Want echte kracht betekent niet dat je altijd sterk moet zijn. Soms begint ze juist bij de zachtheid waarmee je jezelf durft te omarmen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een uitnodiging tot innerlijke kracht, zelfliefde en harmonie."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lotusembleem-met-sierlijke-krullen-2.png",
+                "altText": "Gouden lotusembleem"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Technische productinformatie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kerngegevens"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Productnaam:</strong> JOJOBA"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Producttype:</strong> Verzorgende leave-on lichaamsolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Inhoud:</strong> 100 ml"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Basisolie:</strong> Jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Samenstelling:</strong> 100% jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toegevoegde essentiële oliën:</strong> Geen"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Kleur:</strong> Helder goudgeel"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Geur:</strong> Zeer mild, karakteristiek en licht nootachtig"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Ingrediënten"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Volledige INCI:</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Simmondsia Chinensis Seed Oil."
+              },
+              {
+                "type": "paragraph",
+                "html": "JOJOBA bestaat uitsluitend uit pure jojobaolie, zonder toegevoegde essentiële oliën, parfum of andere ingrediënten."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Veilig gebruik"
+              },
+              {
+                "type": "paragraph",
+                "html": "Uitsluitend voor uitwendig gebruik. Zacht inmasseren op de huid."
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Niet inslikken.",
+                  "Contact met de ogen en slijmvliezen vermijden.",
+                  "Niet aanbrengen op beschadigde of geïrriteerde huid.",
+                  "Bij contact met de ogen voorzichtig spoelen met ruim water.",
+                  "Bij irritatie of een ongewenste huidreactie het gebruik stopzetten.",
+                  "Buiten het bereik van kinderen bewaren."
+                ]
+              },
+              {
+                "type": "paragraph",
+                "html": "Bij een bekende allergie of gevoeligheid voor een van de vermelde ingrediënten wordt het gebruik afgeraden."
+              },
+              {
+                "type": "paragraph",
+                "html": "Bij accidentele inname en aanhoudende klachten medisch advies inwinnen."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bewaring en houdbaarheid"
+              },
+              {
+                "type": "paragraph",
+                "html": "Goed afgesloten bewaren op een droge plaats, beschermd tegen direct zonlicht en overmatige warmte."
+              },
+              {
+                "type": "paragraph",
+                "html": "Bij lagere temperaturen kan jojoba tijdelijk troebel worden of een vastere structuur aannemen. Dit is een normaal fysisch verschijnsel."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Houdbaarheid na opening (PAO):</strong> 12 maanden."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het batchnummer staat vermeld op het etiket."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verantwoordelijke persoon"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Time For You</strong><br>Stephane Detruyer<br>Oude Staatsbaan 174<br>9991 Adegem, België"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>E-mail:</strong> {{CONTACT_EMAIL}}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "jobaced",
+        "name": "Jobaced - 100 ml",
+        "priceInCents": 1700,
+        "stockCount": null,
+        "imagePath": "webshop/jobaced.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/jobaced/gouden-jojobaolie-met-himalayaanse-ceder-1.png",
+                "altText": "Cederhout en cedertakken rond een glazen flesje gouden olie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een verzorgende olie met jojoba en cederhout"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBACED brengt jojobaolie en essentiële olie van Himalayaceder samen in een eenvoudige lichaamsolie. Jojoba vormt de verzorgende basis; cederhout geeft de blend haar eigen houtige geur."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie voor een persoonlijk verzorgingsmoment. Om rustig aan te brengen, de geur op te merken en even aandacht te schenken aan jezelf."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jojoba als dragende basis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojobaolie wordt gewonnen uit de zaden van de jojobastruik (<em>Simmondsia chinensis</em>). Hoewel we haar een olie noemen, bestaat ze hoofdzakelijk uit vloeibare wasesters. In huidverzorging wordt jojoba gebruikt als verzachtend ingrediënt."
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba vormt ook de basis van de andere oliën binnen de Time For You-collectie. Meer informatie over haar eigenschappen en achtergrond vind je bij <a href=\"/webshopje/product/joba\"><em>Jojoba – de dragende basis</em></a>."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Cederhout – een eigen karakter"
+              },
+              {
+                "type": "paragraph",
+                "html": "Voor JOBACED gebruiken we essentiële olie van <em>Cedrus deodara</em>, de Himalayaceder. Deze naaldboom komt van nature voor in het westelijke Himalayagebied. De gebruikte essentiële olie wordt door stoomdestillatie uit het hout gewonnen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het geurkarakter is houtig en balsemachtig. De cederhoutolie die we gebruiken heeft ook licht kamferachtige en rokerige nuances. Daarmee krijgt JOBACED een ander karakter dan de bloemige blends binnen de collectie."
+              },
+              {
+                "type": "paragraph",
+                "html": "Misschien roept die houtgeur bij jou het beeld op van vers geschaafd hout of een wandeling tussen naaldbomen. Welke herinnering of sfeer je erin herkent, is persoonlijk."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Eenvoud, met aandacht samengesteld"
+              },
+              {
+                "type": "paragraph",
+                "html": "In JOBACED heeft elk ingrediënt zijn plaats: jojoba als verzorgende basis en cederhout voor de geur. Een eenvoudige combinatie voor wie graag een houtig accent toevoegt aan de dagelijkse lichaamsverzorging."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie om met aandacht aan te brengen.<br>Om de geur te ontdekken.<br>Om even tijd te maken voor jezelf."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een klein ritueel van aandacht."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/jobaced/himalayaceder-met-warm-cederhout-2.png",
+                "altText": "Botanisch arrangement met cedertakken, cederhout en houtkrullen"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBACED wordt pas bereid bij bestelling. Houd daarom rekening met een korte verwerkingstijd vóór verzending."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lila-lotusornament-met-sierlijke-details-1.png",
+                "altText": "Gouden en lila lotusornament"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "De spirituele betekenis van cederhout"
+              },
+              {
+                "type": "paragraph",
+                "html": "In spirituele beschrijvingen wordt cederhout verbonden met aarding, standvastigheid en bescherming. Ook Himalayaceder, de <em>Cedrus deodara</em> die in JOBACED wordt gebruikt, heeft een plaats in deze symboliek. Het beeld van een stevig gewortelde boom nodigt uit om stil te staan bij je eigen basis: wat draagt jou, wat is belangrijk voor je en waar voel jij je thuis?"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Aarding — thuiskomen bij jezelf"
+              },
+              {
+                "type": "paragraph",
+                "html": "Aarding staat hier voor bewust aanwezig zijn. Je voeten op de grond voelen, je lichaam opmerken en jezelf een ogenblik tijd geven. Binnen een persoonlijk ritueel kan cederhout een herinnering zijn om je aandacht terug te brengen naar het eenvoudige: de aanraking van je handen, je ademhaling en het moment waarin je bent."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Innerlijke kracht — stevig én zacht"
+              },
+              {
+                "type": "paragraph",
+                "html": "De ceder wordt vaak gezien als een symbool van kracht en volharding. Die betekenis kan een uitnodiging zijn om stil te staan bij je eigen draagkracht. Bij wat je al hebt doorleefd, bij wat je overeind houdt en bij de ruimte om onderweg ook steun te ontvangen. Standvastigheid mag samengaan met zachtheid."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bescherming — ruimte voor je grenzen"
+              },
+              {
+                "type": "paragraph",
+                "html": "In de spirituele symboliek van cederhout krijgt bescherming een belangrijke plaats. Je kunt die betekenis verbinden met het koesteren van je eigen ruimte. Met luisteren naar je grenzen, bewust kiezen wat je dichtbij laat komen en aandacht geven aan wat voor jou goed voelt. Een moment waarop ook jouw behoeften een plaats mogen krijgen."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Zuivering — bewust ruimte maken"
+              },
+              {
+                "type": "paragraph",
+                "html": "Cederhout komt ook voor in beschrijvingen van zuiveringsrituelen. Als persoonlijk symbool kan zuivering staan voor het afronden van een periode of het loslaten van verwachtingen die niet langer bij je passen. Het aanbrengen van JOBACED kan zo een klein, bewust gebaar worden: even stilstaan bij wat je wilt bewaren en waarvoor je nieuwe ruimte wilt maken."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bezinning — geworteld en open"
+              },
+              {
+                "type": "paragraph",
+                "html": "Himalayaceder wordt eveneens verbonden met meditatie en bezinning. De boom kan daarbij een beeld zijn van verbondenheid: geworteld in de aarde, met de kruin naar de hemel. Een uitnodiging om aanwezig te blijven in het dagelijkse leven en tegelijk ruimte te laten voor verwondering, betekenis en wat voor jou het alledaagse overstijgt."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Astrologie — verwantschap met Steenbok"
+              },
+              {
+                "type": "paragraph",
+                "html": "In sommige hedendaagse astrologische en aromatische indelingen wordt cederhout verbonden met Steenbok. Thema’s als standvastigheid, geduld en toewijding sluiten aan bij de symboliek van de boom. Deze koppeling verschilt per bron en is bedoeld als inspiratie. Je hoeft geen Steenbok te zijn om je in die kwaliteiten te herkennen."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jouw eigen ritueel"
+              },
+              {
+                "type": "paragraph",
+                "html": "Wie zich in deze betekenissen herkent, kan het verzorgingsmoment verbinden met een eenvoudige intentie: met aandacht bij zichzelf blijven, de eigen grenzen respecteren of een nieuwe stap bewust verwelkomen. De geur en aanraking krijgen daarin de betekenis die jij eraan geeft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Deze spirituele en astrologische associaties zijn symbolische interpretaties. Ze beschrijven geen bewezen werking van JOBACED en hoeven niet voor iedereen hetzelfde te betekenen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Geworteld in wie je bent.<br>Met ruimte voor wat mag groeien."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lotusembleem-met-sierlijke-krullen-2.png",
+                "altText": "Gouden lotusembleem"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Technische productinformatie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kerngegevens"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Productnaam:</strong> JOBACED"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Producttype:</strong> Verzorgende lichaamsolie die op de huid blijft"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Inhoud:</strong> 100 ml"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Basisolie:</strong> Jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toegevoegde essentiële olie:</strong> Himalayaceder (<em>Cedrus deodara</em>)"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Herkomst cederhoutolie:</strong> India"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Gebruikt plantdeel voor de cederhoutolie:</strong> Hout"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Extractiemethode cederhoutolie:</strong> Stoomdestillatie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Uiterlijk:</strong> Heldere, vloeibare olie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Kleur:</strong> Lichtgeel tot goudgeel"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Aroma:</strong> Kenmerkend warm, houtig en balsemachtig, met een licht zoete toets"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Ingrediënten"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Volledige INCI:</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Simmondsia Chinensis Seed Oil, Cedrus Deodara Wood Oil, Limonene."
+              },
+              {
+                "type": "paragraph",
+                "html": "Limonene is een geurallergeen dat van nature voorkomt in de gebruikte cederhoutolie."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Gebruik en voorzorg"
+              },
+              {
+                "type": "paragraph",
+                "html": "Masseer zachtjes in op de huid. Alleen voor uitwendig gebruik."
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Niet inslikken.",
+                  "Contact met de ogen en slijmvliezen vermijden.",
+                  "Niet aanbrengen op beschadigde of geïrriteerde huid.",
+                  "Bij contact met de ogen voorzichtig spoelen met ruim water.",
+                  "Bij irritatie of een ongewenste huidreactie het gebruik stopzetten.",
+                  "Buiten het bereik van kinderen bewaren."
+                ]
+              },
+              {
+                "type": "paragraph",
+                "html": "Niet gebruiken bij een bekende allergie voor een van de vermelde ingrediënten."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bewaring en houdbaarheid"
+              },
+              {
+                "type": "paragraph",
+                "html": "Goed afgesloten, koel en droog bewaren, beschermd tegen direct zonlicht en overmatige warmte."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Houdbaarheid na opening:</strong> 12 maanden, zoals aangegeven met het geopende-potjessymbool 12M op het etiket."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verantwoordelijke persoon"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Time For You</strong><br>Oude Staatsbaan 174<br>9991 Adegem, België"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>E-mail:</strong> {{CONTACT_EMAIL}}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "jobager",
+        "name": "Jobager - 100 ml",
+        "priceInCents": 1700,
+        "stockCount": null,
+        "imagePath": "webshop/jobager.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/jobager/jobager-verzorgende-olie.png",
+                "altText": "Jobager verzorgende olie met bloemen"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een verzorgende olie met jojoba en geranium"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jobager is een met aandacht samengestelde lichaamsolie op basis van pure jojobaolie en geranium essentiële olie. Een combinatie waarin de verzorgende eigenschappen van jojoba samenkomen met het warme, bloemige karakter van geranium."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een eenvoudige olie, bedoeld om met aandacht aan te brengen en van de dagelijkse lichaamsverzorging een aangenaam ritueel te maken."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jojoba als dragende basis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba vormt de basis van Jobager. Deze bijzondere olie wordt gewaardeerd om haar verzorgende eigenschappen en haar aangename gevoel op de huid."
+              },
+              {
+                "type": "paragraph",
+                "html": "Ze vormt ook de basis van de andere oliën binnen deze collectie. Meer informatie over haar eigenschappen en achtergrond vind je bij <a href=\"/webshopje/product/joba\"><em>Jojoba – de dragende basis</em></a>."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Geranium – een zachte verfijning"
+              },
+              {
+                "type": "paragraph",
+                "html": "Aan de jojoba werd geranium essentiële olie (<em>Pelargonium graveolens</em>) toegevoegd, gewonnen uit de bloemen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Niet om te overheersen, maar om Jobager haar eigen karakter te geven. De warme, bloemige geur vormt een harmonieus geheel met de jojobabasis en wordt vaak als aangenaam en rustgevend ervaren."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het resultaat is een verzorgende olie met een subtiele geur die mooi past binnen een persoonlijk verzorgingsritueel."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een eenvoudige olie met een zachte meerwaarde"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jobager hoeft geen grote beloftes te maken. Haar kracht ligt in de eenvoud van twee zorgvuldig gekozen ingrediënten die elkaar mooi aanvullen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie om te verzorgen.<br>Om te vertragen.<br>Om met aandacht aan te brengen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een klein ritueel van harmonie."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/jobager/botanische-roze-geraniumkrans.png",
+                "altText": "Botanische geraniumillustratie"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jobager wordt pas bereid bij bestelling. Houd daarom rekening met een korte verwerkingstijd vóór verzending."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lila-lotusornament-met-sierlijke-details-1.png",
+                "altText": "Gouden en lila lotusornament"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "De spirituele betekenis van geranium"
+              },
+              {
+                "type": "paragraph",
+                "html": "Geranium staat binnen de spirituele traditie symbool voor <strong>harmonie, liefde, bescherming en innerlijk evenwicht</strong>. Haar zachte, bloemige karakter wordt verbonden met warmte en geborgenheid, en nodigt uit om even stil te staan bij wat werkelijk belangrijk is: de verbinding met jezelf en met anderen."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Harmonie en emotioneel evenwicht</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "In de aromatherapie wordt de geur van geranium traditioneel geassocieerd met rust en ontspanning. Ze symboliseert het evenwicht tussen kracht en zachtheid, tussen inspanning en loslaten."
+              },
+              {
+                "type": "paragraph",
+                "html": "Geranium herinnert ons eraan dat we niet altijd sterk hoeven te zijn. Soms ontstaat innerlijke harmonie juist wanneer we onze gevoelens ruimte geven en onszelf toestaan om even niets te moeten."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Liefde, verbinding en bescherming</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "In de bloemensymboliek vertegenwoordigt geranium vriendschap, genegenheid en oprechte verbondenheid. Ze nodigt uit om liefde niet alleen met anderen te delen, maar ook aan jezelf te schenken."
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen bepaalde spirituele tradities staat geranium bovendien symbool voor bescherming tegen negatieve invloeden. Die symboliek roept een gevoel van geborgenheid op: een veilige ruimte waarin je jezelf mag zijn, zonder verwachtingen of verplichtingen."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Geranium en de sterrenbeelden</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen sommige astrologische interpretaties wordt geraniumolie verbonden met <strong>Weegschaal</strong>, het sterrenbeeld dat symbool staat voor harmonie, schoonheid, liefde en evenwicht."
+              },
+              {
+                "type": "paragraph",
+                "html": "Onder de symbolische invloed van Venus weerspiegelt Weegschaal het verlangen naar verbondenheid en het zoeken naar balans tussen geven en ontvangen. Een betekenis die bijzonder mooi aansluit bij de spirituele symboliek van geranium."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Een moment voor jezelf</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Met JOBAGER kan een eenvoudig verzorgingsmoment uitgroeien tot een klein ritueel van aandacht. Terwijl de zachte, bloemige geur je omringt, neem je bewust de tijd om te vertragen en opnieuw verbinding te voelen met jezelf."
+              },
+              {
+                "type": "paragraph",
+                "html": "Want soms begint harmonie niet bij wat er om je heen gebeurt, maar bij de zachtheid die je jezelf durft te schenken."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een uitnodiging tot liefde, geborgenheid en innerlijke harmonie."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lotusembleem-met-sierlijke-krullen-2.png",
+                "altText": "Gouden lotusembleem"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Technische productinformatie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kerngegevens"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Productnaam:</strong> JOBAGER"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Producttype:</strong> Verzorgende leave-on lichaamsolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Inhoud:</strong> 100 ml"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Basisolie:</strong> Jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toegevoegde essentiële olie:</strong> Geranium (<em>Pelargonium graveolens</em>)"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Herkomst geraniumolie:</strong> India"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Gebruikt plantdeel:</strong> Bloemen"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Extractiemethode:</strong> Stoomdestillatie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Aroma geraniumolie:</strong> Bloemig"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Kleur geraniumolie:</strong> Lichtgeel tot licht groen-geel"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Ingrediënten"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Volledige INCI:</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Simmondsia Chinensis Seed Oil, Pelargonium Graveolens Flower Oil, Citronellol, Geraniol, Linalool, Beta-Caryophyllene, Citral, Terpineol, Pinene, Geranyl Acetate, Limonene."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Veilig gebruik"
+              },
+              {
+                "type": "paragraph",
+                "html": "Uitsluitend voor uitwendig gebruik. Zacht inmasseren op de huid."
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Niet inslikken.",
+                  "Contact met de ogen en slijmvliezen vermijden.",
+                  "Niet aanbrengen op beschadigde of geïrriteerde huid.",
+                  "Bij contact met de ogen voorzichtig spoelen met ruim water.",
+                  "Bij irritatie of een ongewenste huidreactie het gebruik stopzetten.",
+                  "Buiten het bereik van kinderen bewaren."
+                ]
+              },
+              {
+                "type": "paragraph",
+                "html": "Bij een bekende allergie of gevoeligheid voor een van de vermelde ingrediënten wordt het gebruik afgeraden."
+              },
+              {
+                "type": "paragraph",
+                "html": "Bij accidentele inname en aanhoudende klachten medisch advies inwinnen."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bewaring"
+              },
+              {
+                "type": "paragraph",
+                "html": "Goed afgesloten, koel en droog bewaren, beschermd tegen direct zonlicht en overmatige warmte."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Houdbaarheid:</strong> 12 maanden na opening."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het batchnummer staat vermeld op het etiket."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verantwoordelijke persoon"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Time For You</strong><br>Stephane Detruyer<br>Oude Staatsbaan 174<br>9991 Adegem, België"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>E-mail:</strong> {{CONTACT_EMAIL}}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "jobalav",
+        "name": "Jobalav - 100 ml",
+        "priceInCents": 1700,
+        "stockCount": null,
+        "imagePath": "webshop/jobalav.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/jobalav/vrijstaand-lavendelarrangement-met-gouden-olie-1.png",
+                "altText": "Lavendelarrangement met gouden olie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een verzorgende olie met jojoba en lavendel"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBALAV is een met aandacht samengestelde lichaamsolie op basis van pure jojobaolie en essentiële olie van echte lavendel. Een combinatie waarin de verzorgende eigenschappen van jojoba samenkomen met het bloemige, kruidige karakter van lavendel."
+              },
+              {
+                "type": "paragraph",
+                "html": "Deze olie is bedoeld als een klein ritueel van zachtheid. Een moment om te vertragen, te verzorgen en jezelf even de aandacht te geven die in het dagelijkse leven soms naar de achtergrond verdwijnt."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jojoba als dragende basis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba vormt de basis van JOBALAV. Deze bijzondere olie wordt gewaardeerd om haar zachte karakter, haar verzorgende eigenschappen en haar aangename gevoel op de huid."
+              },
+              {
+                "type": "paragraph",
+                "html": "Ze vormt ook de basis van de andere oliën binnen de Time For You-collectie. Meer informatie over haar eigenschappen en achtergrond vind je bij <a href=\"/webshopje/product/joba\"> <em>Jojoba – de dragende basis</em> </a>."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Lavendel – een zachte aanwezigheid"
+              },
+              {
+                "type": "paragraph",
+                "html": "Aan de jojoba werd essentiële olie van echte lavendel (<em>Lavandula angustifolia</em>) toegevoegd. Deze olie geeft JOBALAV haar herkenbare bloemige en kruidige geur, met een frisse toets."
+              },
+              {
+                "type": "paragraph",
+                "html": "Lavendel hoeft niet op de voorgrond te treden om haar aanwezigheid voelbaar te maken. Haar vertrouwde aroma doet misschien denken aan een zomerse tuin of aan een rustig avondmoment. Een geur die het verzorgen van je huid een eigen, persoonlijk karakter geeft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Hoe je die geur beleeft, is persoonlijk. JOBALAV nodigt uit om de olie rustig aan te brengen, het lavendelaroma op te merken en even aandacht te schenken aan jezelf."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een eenvoudige olie met een zachte meerwaarde"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBALAV is een verzorgende olie waarin twee zorgvuldig gekozen ingrediënten elkaar aanvullen: jojoba als dragende basis en echte lavendel voor haar kenmerkende geur."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie om te verzorgen.<br>Om even stil te staan bij jezelf.<br>Om met aandacht aan te brengen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een klein ritueel van aandacht."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/jobalav/symmetrisch-lavendelboeket-op-transparante-achtergrond-2.png",
+                "altText": "Symmetrisch lavendelboeket"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBALAV wordt pas bereid bij bestelling. Houd daarom rekening met een korte verwerkingstijd vóór verzending."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lila-lotusornament-met-sierlijke-details-1.png",
+                "altText": "Gouden en lila lotusornament"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "De spirituele betekenis van lavendel"
+              },
+              {
+                "type": "paragraph",
+                "html": "Lavendel wordt in spirituele en symbolische beschrijvingen verbonden met <strong>rust, vrede, zuivering en zachte liefde</strong>. Haar symboliek nodigt uit tot verstilling, tot aandacht voor wat er vanbinnen leeft en tot een mildere ontmoeting met jezelf."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Rust en innerlijk evenwicht</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Rust hoeft niet te betekenen dat alles opgelost is. Soms is het een moment waarop gedachten er mogen zijn en gevoelens niet meteen een antwoord vragen. Binnen die beleving staat lavendel symbool voor de ruimte om even niets te hoeven veranderen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Haar verbinding met harmonie kan een herinnering zijn om inspanning en rust naast elkaar te laten bestaan. Om jezelf niet alleen te waarderen om wat je doet, maar ook aandacht te schenken aan wie je bent."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Zuivering, bescherming en zachte verbondenheid</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen spirituele kruidenbeschrijvingen verwijst zuivering symbolisch naar het loslaten van wat je niet langer wilt meedragen. Bescherming sluit daarop aan als het koesteren van je eigen ruimte en grenzen. Een uitnodiging om te voelen wat je wilt bewaren, wat aandacht verdient en wat je achter je wilt laten."
+              },
+              {
+                "type": "paragraph",
+                "html": "Lavendel wordt ook verbonden met toewijding en vriendschappelijke liefde: luisteren, nabij zijn en aandacht schenken zonder onmiddellijk iets te moeten oplossen. Bij herinnering en afscheid kan ze een persoonlijk symbool van troost worden. Verdriet en dankbaarheid mogen daarin naast elkaar bestaan."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Lavendel en de sterrenbeelden</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen verschillende esoterische kruidenstelsels wordt lavendel verbonden met <strong>Mercurius</strong>, het element <strong>lucht</strong> en de sterrenbeelden <strong>Tweelingen en Maagd</strong>. Deze koppelingen verschillen per stroming en behoren tot de astrologische symboliek."
+              },
+              {
+                "type": "paragraph",
+                "html": "Bij <strong>Tweelingen</strong> sluiten de thema’s gedachten, nieuwsgierigheid en communicatie aan. Bij <strong>Maagd</strong> staan zorgvuldigheid, onderscheidingsvermogen en aandacht voor het dagelijkse centraal. In de beleving rond lavendel kunnen die beelden een zachte uitnodiging vormen: aandachtig luisteren, ruimte laten tussen gedachten en jezelf met minder strengheid benaderen."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Een moment van aandacht voor jezelf</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Met JOBALAV kun je een eenvoudig verzorgingsmoment verbinden met een persoonlijke intentie. Ruimte maken voor je gevoelens, de dag bewust afronden of even stilstaan bij iemand die je dierbaar is. De symboliek geeft geen belofte over de werking van de olie; de betekenis ontstaat in wat dit moment voor jou vertegenwoordigt."
+              },
+              {
+                "type": "paragraph",
+                "html": "Soms hoeft er niets opgelost of bereikt te worden. Soms is het genoeg om jezelf dezelfde zachtheid te schenken die je zo vanzelfsprekend aan een ander geeft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Met zachtheid bewaren wat dierbaar is.<br>Met aandacht ruimte maken voor wat komt."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lotusembleem-met-sierlijke-krullen-2.png",
+                "altText": "Gouden lotusembleem"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Technische productinformatie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kerngegevens"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Productnaam:</strong> JOBALAV"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Producttype:</strong> Verzorgende leave-on lichaamsolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Inhoud:</strong> 100 ml"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Basisolie:</strong> Jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toegevoegde essentiële olie:</strong> Echte lavendel (<em>Lavandula angustifolia</em>)"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Herkomst lavendelolie:</strong> Bulgarije"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Gebruikt plantdeel:</strong> Bloemen"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Extractiemethode:</strong> Stoomdestillatie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Aroma:</strong> Kenmerkend bloemig en kruidig lavendelaroma, met een frisse toets"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Ingrediënten"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Volledige INCI:</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Simmondsia Chinensis Seed Oil, Lavandula Angustifolia Oil, Linalool, Limonene."
+              },
+              {
+                "type": "paragraph",
+                "html": "Linalool en limonene zijn geurallergenen die van nature voorkomen in de gebruikte lavendelolie."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Veilig gebruik"
+              },
+              {
+                "type": "paragraph",
+                "html": "Uitsluitend voor uitwendig gebruik. Zacht inmasseren op de huid."
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Niet inslikken.",
+                  "Contact met de ogen en slijmvliezen vermijden.",
+                  "Niet aanbrengen op beschadigde of geïrriteerde huid.",
+                  "Bij contact met de ogen voorzichtig spoelen met ruim water.",
+                  "Bij irritatie of een ongewenste huidreactie het gebruik stopzetten.",
+                  "Buiten het bereik van kinderen bewaren."
+                ]
+              },
+              {
+                "type": "paragraph",
+                "html": "Niet gebruiken bij een bekende allergie voor een van de vermelde ingrediënten."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bewaring"
+              },
+              {
+                "type": "paragraph",
+                "html": "Goed afgesloten, koel en droog bewaren, beschermd tegen direct zonlicht en overmatige warmte."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Houdbaarheid:</strong> 12 maanden na opening."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het batchnummer staat vermeld op het etiket."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verantwoordelijke persoon"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Time For You</strong><br>Stephane Detruyer<br>Oude Staatsbaan 174<br>9991 Adegem, België"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>E-mail:</strong> {{CONTACT_EMAIL}}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "jobalot",
+        "name": "Jobalot - 100 ml",
+        "priceInCents": 1800,
+        "stockCount": null,
+        "imagePath": "webshop/jobalot.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/jobalot/jojoba-olie-met-blauwe-waterlelies-1.png",
+                "altText": "Blauwe lotus met een glazen flesje gouden jojobaolie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een lichaamsolie met jojoba en blauwe lotus"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBALOT brengt jojobaolie en blauwe lotus samen in een lichaamsolie met een zoet, bloemig geurkarakter. De jojoba vormt de dragende basis, terwijl de blauwe lotus de combinatie haar eigen accent geeft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een beetje olie tussen je handen, een rustige beweging over je huid. Een eenvoudig verzorgingsmoment waarvoor je even tijd mag maken. Om de geur te ontdekken, aandacht te schenken aan je lichaam en zelf het tempo te bepalen."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jojoba als dragende basis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba vormt het grootste deel van JOBALOT. In deze basis wordt de blauwe lotusolie zorgvuldig verdeeld, zodat je beide ingrediënten samen aanbrengt op de huid."
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba loopt als een vertrouwde basis door de Time For You-collectie. Iedere blend krijgt vervolgens een eigen geurkarakter door het toegevoegde ingrediënt. Meer over deze basis lees je bij <a href=\"/webshopje/product/joba\"> <em>Jojoba – de dragende basis</em> </a>."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Blauwe lotus – bloemig, met een aardse nuance"
+              },
+              {
+                "type": "paragraph",
+                "html": "Blauwe lotus (<em>Nymphaea caerulea</em>) staat ook bekend als de Egyptische blauwe waterlelie. Haar blauw tot lila gekleurde bloemen hebben een opvallend geel hart. Hoewel haar naam anders doet vermoeden, behoort deze waterplant botanisch tot de waterlelies."
+              },
+              {
+                "type": "paragraph",
+                "html": "De blauwe lotusolie in JOBALOT is afkomstig uit de bloemblaadjes. Ze geeft de blend een zoete, bloemige geur met subtiele aardse ondertonen. Een geurkarakter waarin de bloemige en aardse nuances naast elkaar aanwezig zijn."
+              },
+              {
+                "type": "paragraph",
+                "html": "Hoe je die geur beleeft, is persoonlijk. Misschien merk je eerst het zoete op, misschien juist de aardse toets. Neem gerust de tijd om te ontdekken welke nuances jij herkent en hoe de geur bij jouw verzorgingsmoment past."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Eenvoud, met aandacht samengesteld"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBALOT bestaat uit jojobaolie en blauwe lotusolie. Twee ingrediënten, samengebracht in een eenvoudige formule met een herkenbaar eigen karakter. Voor het aanbrengen na het douchen of op een ander moment waarop je graag tijd neemt voor je lichaamsverzorging."
+              },
+              {
+                "type": "paragraph",
+                "html": "Dat moment hoeft geen uitgebreid ritueel te zijn. Een kleine hoeveelheid olie, je handen op je huid en de aandacht die je eraan wilt geven, kunnen al genoeg zijn. Je kiest zelf hoe eenvoudig of uitgebreid je het maakt."
+              },
+              {
+                "type": "paragraph",
+                "html": "Om rustig aan te brengen.<br>Om de geur te ontdekken.<br>Om even tijd te nemen voor jezelf."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een klein ritueel van aandacht."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/jobalot/blauwe-egyptische-waterlelies-in-bloei.png",
+                "altText": "Bloeiende blauwe lotus met groene waterleliebladeren"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBALOT wordt pas bereid bij bestelling. Houd daarom rekening met een korte verwerkingstijd vóór verzending."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lila-lotusornament-met-sierlijke-details-1.png",
+                "altText": "Gouden en lila lotusornament"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "De spirituele betekenis van blauwe lotus"
+              },
+              {
+                "type": "paragraph",
+                "html": "Blauwe lotus draagt een rijke symboliek van wedergeboorte, licht en innerlijke groei. In het oude Egypte werd ze verbonden met de zon en de vernieuwing van het leven. In hedendaagse spirituele beschrijvingen krijgt ze ook een plaats bij intuïtie, bezinning en het luisteren naar wat vanbinnen leeft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Deze betekenissen kunnen een persoonlijk verzorgingsmoment een diepere intentie geven. Een gelegenheid om stil te staan bij waar je bent, wat je meedraagt en wat in jou ruimte vraagt."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Wedergeboorte en vernieuwing"
+              },
+              {
+                "type": "paragraph",
+                "html": "Het openen van de blauwe lotus in het ochtendlicht werd in het oude Egypte gezien als een beeld van de terugkerende zon. Zo werd de bloem een symbool van wedergeboorte: het leven dat zich opnieuw ontvouwt."
+              },
+              {
+                "type": "paragraph",
+                "html": "Voor wie zich hierin herkent, kan ze symbool staan voor opnieuw mogen beginnen. Met alles wat je al hebt beleefd, geleerd en gevoeld. Een nieuwe stap mag klein zijn. Soms begint verandering bij het erkennen van een verlangen, het respecteren van een grens of het voorzichtig toelaten van iets nieuws."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Licht en bewustwording"
+              },
+              {
+                "type": "paragraph",
+                "html": "In de Egyptische mythologie is de lotus verbonden met Nefertem, met de schepping en met het eerste licht. Die oude beeldtaal kan ook vandaag iets herkenbaars dragen: het moment waarop je iets in jezelf begint te zien dat eerder op de achtergrond bleef."
+              },
+              {
+                "type": "paragraph",
+                "html": "Misschien is dat een behoefte die al langer om aandacht vraagt. Een gevoel waarvoor nog weinig woorden zijn. Of een deel van jezelf dat je met meer mildheid wilt ontmoeten. Je mag daarbij je eigen tempo volgen. Er hoeft niets meteen helder te worden; ook bij wat nog onzeker is, kun je met aandacht aanwezig blijven."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Wijsheid en innerlijke groei"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen de spirituele kleursymboliek wordt de blauwe lotusbloem verbonden met wijsheid, kennis en leren. Ze kan zo een beeld zijn voor een innerlijke ontwikkeling die zich blijft ontvouwen, door ervaringen, ontmoetingen en de vragen die het leven met zich meebrengt."
+              },
+              {
+                "type": "paragraph",
+                "html": "Je hoeft jezelf niet helemaal te begrijpen om jezelf met zorg te behandelen. Er mag ruimte zijn voor zoeken, voor een ander inzicht en voor het veranderen van richting. Wat je vandaag nodig hebt, mag verschillen van gisteren. Ook dat kan deel zijn van groeien: steeds opnieuw leren luisteren naar wie je nu bent."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Intuïtie en verbondenheid met jezelf"
+              },
+              {
+                "type": "paragraph",
+                "html": "In hedendaagse spirituele beschrijvingen wordt blauwe lotus ook verbonden met intuïtie en innerlijke aandacht. Als symbool kan ze je herinneren aan de waarde van even luisteren, voordat je een antwoord zoekt of een volgende stap zet."
+              },
+              {
+                "type": "paragraph",
+                "html": "Wat voel je op dit moment? Waar verlang je naar? Wat past bij jou, en waar wil je zorgvuldig bij stilstaan? Je hoeft je eerste indruk niet meteen te volgen. Je kunt haar opmerken, onderzoeken en naast je ervaringen leggen. Zo mag verbondenheid met jezelf ook iets zachts en nieuwsgierigs zijn."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een eigen ritueel, een persoonlijke betekenis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Wie zich aangesproken voelt door deze symboliek, kan het aanbrengen van JOBALOT verbinden met een eenvoudige intentie. Een nieuw begin bewust markeren. Aandacht schenken aan wat je voelt. Of jezelf een moment gunnen waarin je even niets hoeft op te lossen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Je zou dit de reis van de ziel kunnen noemen: de persoonlijke weg waarop je verandert, ontdekt en jezelf telkens opnieuw ontmoet. De symboliek van blauwe lotus biedt daarvoor een beeld, geen belofte van wat de olie teweegbrengt. Welke betekenis dit moment krijgt, mag helemaal van jou zijn."
+              },
+              {
+                "type": "paragraph",
+                "html": "Met mildheid ontmoeten wat er is.<br>Met aandacht ruimte geven aan wat zich ontvouwt."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lotusembleem-met-sierlijke-krullen-2.png",
+                "altText": "Gouden lotusembleem"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Technische productinformatie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kerngegevens"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Productnaam:</strong> JOBALOT"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Producttype:</strong> Leave-on lichaamsolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Inhoud:</strong> 100 ml"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Basisolie:</strong> Jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toegevoegde olie:</strong> Blauwe lotusolie (<em>Nymphaea caerulea</em>)"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Herkomst blauwe lotusolie:</strong> India"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Gebruikt plantdeel:</strong> Bloemblaadjes"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Uiterlijk:</strong> Heldere, vloeibare olie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Kleur:</strong> Lichtgeel tot goudgeel"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Geur:</strong> Zoet en bloemig, met subtiele aardse ondertonen"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Samenstelling en ingrediënten"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBALOT is een lichaamsolie op basis van jojobaolie en blauwe lotusolie."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Volledige INCI:</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Simmondsia Chinensis Seed Oil, Nymphaea Caerulea Flower Oil, Benzyl Alcohol, Linalool, Limonene."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Gebruik"
+              },
+              {
+                "type": "paragraph",
+                "html": "Masseer zachtjes in op de huid."
+              },
+              {
+                "type": "paragraph",
+                "html": "Alleen voor uitwendig gebruik."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Houdbaarheid en batch"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Houdbaarheid:</strong> 12 maanden na opening."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het batchnummer staat vermeld op het etiket."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verantwoordelijke persoon"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Time For You</strong><br>Stephane Detruyer<br>Oude Staatsbaan 174<br>9991 Adegem, België"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>E-mail:</strong> {{CONTACT_EMAIL}}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "jobaro",
+        "name": "Jobaro - 100ml",
+        "priceInCents": 2900,
+        "stockCount": null,
+        "imagePath": "webshop/jobaro.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/jobaro/romantische-rozen-en-gouden-olie.png",
+                "altText": "Romantische rozen en gouden olie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een verzorgende olie met jojoba en roos"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBARO is een met aandacht samengestelde lichaamsolie op basis van pure jojobaolie en roos absolue. Een zachte combinatie waarin de verzorgende eigenschappen van jojoba samenkomen met het warme, verfijnde karakter van de damastroos."
+              },
+              {
+                "type": "paragraph",
+                "html": "Deze olie is bedoeld als een klein ritueel van zachtheid. Een moment om te vertragen, te verzorgen en jezelf even de aandacht te geven die in het dagelijkse leven soms naar de achtergrond verdwijnt."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jojoba als dragende basis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba vormt de basis van JOBARO. Deze bijzondere olie wordt gewaardeerd om haar zachte karakter, haar verzorgende eigenschappen en haar aangename gevoel op de huid."
+              },
+              {
+                "type": "paragraph",
+                "html": "Ze vormt ook de basis van de andere oliën binnen de Time For You-collectie. Meer informatie over haar eigenschappen en achtergrond vind je bij <a href=\"/webshopje/product/joba\"> <em>Jojoba – de dragende basis</em> </a>."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Roos – een zachte aanwezigheid"
+              },
+              {
+                "type": "paragraph",
+                "html": "Aan de jojoba werd roos absolue (<em>Rosa damascena</em>) toegevoegd. Dit kostbare extract wordt gewonnen uit de bloemblaadjes van de damastroos en wordt gewaardeerd om zijn rijke, warme en verfijnde geur."
+              },
+              {
+                "type": "paragraph",
+                "html": "Roos hoeft zich niet op te dringen om aanwezig te zijn. Haar karakter is zacht, maar tegelijk diep. Ze brengt een subtiele bloemige warmte die uitnodigt tot vertragen en bewust voelen. Niet overweldigend, maar eerder als een zachte aanwezigheid die op de achtergrond mee mag reizen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Ook haar geur heeft iets bijzonders. Veel mensen ervaren roos als troostend, warm en harmoniserend. Het aroma kan van een eenvoudig verzorgingsmoment een persoonlijke beleving maken, waarin aandacht en zachtheid centraal staan."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een eenvoudige olie met een zachte meerwaarde"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBARO is geen luid product. Geen grote beloftes. Wel een mooie verzorgende olie waarin twee zorgvuldig gekozen ingrediënten elkaar aanvullen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie om te verzorgen.<br>Om zachtheid te ontmoeten.<br>Om met liefdevolle aandacht aan te brengen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een klein ritueel van liefdevolle aandacht."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/jobaro/symmetrisch-boeket-van-roze-rozen.png",
+                "altText": "Symmetrisch boeket van roze rozen"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBARO wordt pas bereid bij bestelling. Houd daarom rekening met een korte verwerkingstijd vóór verzending."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lila-lotusornament-met-sierlijke-details-1.png",
+                "altText": "Gouden en lila lotusornament"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "De spirituele betekenis van roos"
+              },
+              {
+                "type": "paragraph",
+                "html": "De roos wordt al eeuwenlang verbonden met <strong>liefde, schoonheid, zachtheid en de wijsheid van het hart</strong>. Haar verfijnde bloemblaadjes en betoverende geur staan symbool voor oprechte genegenheid, mededogen en de bijzondere kracht van liefde, zowel voor anderen als voor jezelf."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Liefde en de ontplooiing van het hart</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen spirituele beschrijvingen wordt de roos vaak geassocieerd met het hartchakra, dat symbolisch verbonden is met liefde, verbondenheid en mededogen. Zoals een rozenknop zich langzaam opent, kan ook het hart zich stap voor stap ontvouwen voor vertrouwen, tederheid en nieuwe ervaringen."
+              },
+              {
+                "type": "paragraph",
+                "html": "De roos herinnert ons eraan dat liefde niet alleen bestaat uit geven, maar ook uit ontvangen. Soms begint echte verbondenheid bij de mildheid waarmee we naar onszelf kijken."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Zachtheid, innerlijke kracht en transformatie</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "De zachte bloemblaadjes en beschermende doornen vormen samen een bijzonder symbool: <strong>liefdevol zijn zonder jezelf te verliezen</strong>. De roos verenigt kwetsbaarheid met kracht en herinnert ons eraan dat gezonde grenzen en een open hart elkaar niet uitsluiten."
+              },
+              {
+                "type": "paragraph",
+                "html": "In verschillende spirituele interpretaties staat de ontluikende roos bovendien symbool voor persoonlijke groei en bewustwording. Haar geleidelijke bloei nodigt uit om verandering met geduld te omarmen en schoonheid te ontdekken in iedere fase van het leven."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Roos en de sterrenbeelden</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen sommige astrologische interpretaties wordt de roos vooral verbonden met <strong>Stier en Weegschaal</strong>. Beide sterrenbeelden staan traditioneel onder de symbolische invloed van <strong>Venus</strong>, de planeet die geassocieerd wordt met liefde, schoonheid, harmonie en genegenheid."
+              },
+              {
+                "type": "paragraph",
+                "html": "Bij <strong>Stier</strong> weerspiegelt de roos de waardering voor schoonheid, zintuiglijk genieten en warme, duurzame verbondenheid. Bij <strong>Weegschaal</strong> symboliseert ze romantiek, evenwicht en het verlangen naar harmonie in relaties. Twee verschillende karakters die elkaar ontmoeten in de tijdloze betekenis van liefde."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Een moment van aandacht voor jezelf</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Met JOBARO kan een eenvoudig verzorgingsmoment uitgroeien tot een persoonlijk ritueel van zachtheid en aandacht. Terwijl de verfijnde rozengeur je omringt, neem je even de tijd om te vertragen, bewust aanwezig te zijn en jezelf iets liefdevols te schenken."
+              },
+              {
+                "type": "paragraph",
+                "html": "Want soms schuilt de mooiste vorm van liefde in een klein gebaar: jezelf de ruimte geven om gewoon te zijn wie je bent."
+              },
+              {
+                "type": "paragraph",
+                "html": "Met zachtheid je hart laten spreken.<br>Met liefde jezelf blijven."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lotusembleem-met-sierlijke-krullen-2.png",
+                "altText": "Gouden lotusembleem"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Technische productinformatie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kerngegevens"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Productnaam:</strong> JOBARO"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Producttype:</strong> Verzorgende leave-on lichaamsolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Inhoud:</strong> 100 ml"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Basisolie:</strong> Jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toegevoegd extract:</strong> Roos absolue (<em>Rosa damascena</em>)"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Herkomst rozenextract:</strong> Turkije"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Gebruikt plantdeel:</strong> Bloemen"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Extractiemethode:</strong> Oplosmiddelextractie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Aroma rozenolie:</strong> Rijk, warm, bloemig en verfijnd"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Ingrediënten"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Volledige INCI:</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Simmondsia Chinensis Seed Oil, Rosa Damascena Flower Extract, Citronellol, Geraniol, Benzyl Alcohol, Eugenol, Linalyl Acetate, Geranyl Acetate, Linalool."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Veilig gebruik"
+              },
+              {
+                "type": "paragraph",
+                "html": "Uitsluitend voor uitwendig gebruik door volwassenen. Zacht inmasseren op de huid."
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Niet inslikken.",
+                  "Contact met de ogen en slijmvliezen vermijden.",
+                  "Niet aanbrengen op beschadigde of geïrriteerde huid.",
+                  "Bij contact met de ogen voorzichtig spoelen met ruim water.",
+                  "Bij irritatie of een ongewenste huidreactie het gebruik stopzetten.",
+                  "Buiten het bereik van kinderen bewaren."
+                ]
+              },
+              {
+                "type": "paragraph",
+                "html": "Bij een bekende allergie of gevoeligheid voor een van de vermelde ingrediënten wordt het gebruik afgeraden."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bewaring"
+              },
+              {
+                "type": "paragraph",
+                "html": "Goed afgesloten, koel en droog bewaren, beschermd tegen direct zonlicht en overmatige warmte."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Houdbaarheid:</strong> 12 maanden na opening."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het batchnummer staat vermeld op het etiket."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verantwoordelijke persoon"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Time For You</strong><br>Stephane Detruyer<br>Oude Staatsbaan 174<br>9991 Adegem, België"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>E-mail:</strong> {{CONTACT_EMAIL}}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "jobasan",
+        "name": "Jobasan - 100 ml",
+        "priceInCents": 1800,
+        "stockCount": null,
+        "imagePath": "webshop/jobasan.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/jobasan/gouden-olie-met-sandelhout-en-bladeren.png",
+                "altText": "Glazen flesje gouden olie met sandelhout en groene bladeren"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een verzorgende olie met jojoba en sandelhout"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBASAN is een met aandacht samengestelde lichaamsolie op basis van jojobaolie en essentiële sandelhoutolie. De verzorgende jojobabasis ontmoet het warme, houtachtige karakter van sandelhout: een geur met een zachte zoetheid en een eigen, herkenbare diepte."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie voor een persoonlijk verzorgingsmoment. Om rustig over de huid te verdelen, de geur te ontdekken en even aandacht te geven aan jezelf."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jojoba als dragende basis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojoba vormt de basis van JOBASAN. Deze plantaardige vloeibare was, doorgaans jojobaolie genoemd, wordt in huidverzorging gebruikt om de huid te verzachten en te helpen haar vocht vast te houden."
+              },
+              {
+                "type": "paragraph",
+                "html": "Ze vormt ook de basis van de andere oliën binnen de Time For You-collectie. Meer informatie over haar eigenschappen en achtergrond vind je bij <a href=\"/webshopje/product/joba\"><em>Jojoba – de dragende basis</em></a>."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Sandelhout – warmte met een eigen diepte"
+              },
+              {
+                "type": "paragraph",
+                "html": "Aan de jojoba is essentiële sandelhoutolie toegevoegd, gewonnen uit hout door stoomdestillatie. Ze geeft JOBASAN haar kenmerkende houtachtige geur, met warme en zachtzoete nuances."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het karakter van sandelhout laat zich niet in één geurnoot vangen. Naast het houtachtige kunnen ook zachtere, romige nuances naar voren komen. Hoe je die verschillende toetsen ervaart, is persoonlijk."
+              },
+              {
+                "type": "paragraph",
+                "html": "Tijdens het aanbrengen krijgt de geur alle ruimte om deel te worden van je verzorgingsmoment. Misschien roept ze voor jou de warmte van hout op, een ingetogen sfeer of eenvoudigweg het plezier van een geur die bij je past."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een eenvoudig ritueel van aandacht"
+              },
+              {
+                "type": "paragraph",
+                "html": "In JOBASAN komen huidverzorging en geurbeleving samen: jojoba als verzorgende basis en sandelhout voor het warme, houtachtige accent. Een combinatie voor wie graag bewust tijd maakt voor het verzorgen van het lichaam."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie om met aandacht aan te brengen.<br>Om warmte in de geur te ontdekken.<br>Om even bij jezelf stil te staan."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een warm moment, helemaal voor jezelf."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/jobasan/symmetrisch-sandelhouten-ornament-met-bladeren.png",
+                "altText": "Breed botanisch arrangement van sandelhout en groene bladeren"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBASAN wordt pas bereid bij bestelling. Houd daarom rekening met een korte verwerkingstijd vóór verzending."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lila-lotusornament-met-sierlijke-details-1.png",
+                "altText": "Gouden en lila lotusornament"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "De spirituele betekenis van sandelhout"
+              },
+              {
+                "type": "paragraph",
+                "html": "Sandelhout draagt een rijke geschiedenis van gebed, ritueel en bezinning. In verschillende hindoeïstische en boeddhistische tradities krijgt het geurige hout een plaats als wierook, offergave of gebedskraal. Vanuit die verbondenheid met het heilige wordt sandelhout geassocieerd met <strong>toewijding, verstilling en spirituele verbinding</strong>."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Aarding en innerlijke aanwezigheid</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen moderne spirituele aromatherapie wordt sandelhout vaak als aardend beschreven. Die symboliek kan een uitnodiging zijn om terug te keren naar het hier en nu: je voeten op de grond, aandacht voor je lichaam en ruimte voor wat je op dit moment ervaart."
+              },
+              {
+                "type": "paragraph",
+                "html": "Vanuit die gedachte hoeft aarding niet te betekenen dat je altijd stevig moet staan. Ook wanneer je twijfelt of je evenwicht zoekt, mag je jezelf met mildheid ontmoeten. Aanwezig zijn begint soms eenvoudigweg bij erkennen hoe het werkelijk met je gaat."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Verstilling en meditatie</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Sandelhout wordt gebruikt bij meditatie en gebed, onder meer in de vorm van wierook en mala’s waarmee mantra’s worden geteld. Het kan zo symbool staan voor het verzamelen van je aandacht en het bewust onderbreken van de dagelijkse stroom."
+              },
+              {
+                "type": "paragraph",
+                "html": "Je hoeft daarvoor je gedachten niet stil te krijgen. Misschien is het voldoende om even te luisteren, zonder meteen iets op te lossen. Om te voelen wat aandacht vraagt en jezelf de tijd te gunnen daarbij te blijven."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toewijding en verbondenheid</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "In hindoeïstische rituelen wordt sandelhoutpasta aangeboden als een gebaar van eerbied en toewijding aan het goddelijke. De aandacht waarmee die offergave wordt bereid en aangebracht, maakt deel uit van het ritueel."
+              },
+              {
+                "type": "paragraph",
+                "html": "Als persoonlijke vertaling kan die symboliek herinneren aan zorgvuldig omgaan met wat je dierbaar is: een geliefde, een overtuiging, een verbinding of je eigen welzijn. Toewijding kan zichtbaar worden in kleine gebaren, in oprecht luisteren en in tijd maken voor elkaar."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Zuivering en bescherming</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "In sommige spirituele beschrijvingen wordt sandelhout verbonden met zuivering en bescherming. Je kunt daarin een symbolische uitnodiging zien om stil te staan bij wat je wilt loslaten en bij wat je wilt koesteren."
+              },
+              {
+                "type": "paragraph",
+                "html": "Bescherming krijgt dan een persoonlijke betekenis: je grenzen respecteren, je eigen ruimte bewaken en bewust kiezen waaraan je aandacht schenkt. Een moment om jezelf af te vragen wat je nodig hebt en wat je niet langer hoeft mee te dragen."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Sandelhout en de chakra’s</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen hedendaagse chakra-interpretaties wordt sandelhout onder meer verbonden met het <strong>wortelchakra, het derde oog en het kruinchakra</strong>. Andere beschrijvingen noemen ook het hartchakra. Die toewijzingen verschillen per bron en vormen geen vaste, algemeen geldende indeling."
+              },
+              {
+                "type": "paragraph",
+                "html": "Als symbolisch beeld kunnen ze samen verwijzen naar geworteld blijven, met aandacht naar binnen kijken en je verbonden voelen met iets wat groter is dan jezelf. Met ruimte voor zachtheid, verwondering en je eigen manier van betekenis geven."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Een moment voor jezelf</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Wie zich in deze betekenissen herkent, kan het aanbrengen van JOBASAN verbinden met een eenvoudige intentie: even landen, aandacht schenken aan wat vanbinnen leeft of bewust tijd maken voor wat wezenlijk voelt. Deze symboliek is geen belofte van de olie; ze krijgt betekenis door de aandacht die jij eraan geeft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Met beide voeten op de aarde.<br>Met aandacht voor wat je vanbinnen raakt.<br>Met ruimte voor wat je overstijgt."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lotusembleem-met-sierlijke-krullen-2.png",
+                "altText": "Gouden lotusembleem"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Technische productinformatie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kerngegevens"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Productnaam:</strong> JOBASAN"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Producttype:</strong> Verzorgende leave-on lichaamsolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Inhoud:</strong> 100 ml"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Basisolie:</strong> Jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toegevoegde essentiële olie:</strong> Sandelhoutolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Gebruikt plantdeel voor de sandelhoutolie:</strong> Hout"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Extractiemethode van de sandelhoutolie:</strong> Stoomdestillatie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Uiterlijk:</strong> Heldere, vloeibare olie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Kleur:</strong> Lichtgeel tot goudgeel"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Aroma:</strong> Kenmerkend warm en houtachtig, met zoete, balsamische nuances"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Ingrediënten"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Volledige INCI:</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Simmondsia Chinensis Seed Oil, Santalum Album Oil, Santalum Austrocaledonicum Wood Oil, Farnesol."
+              },
+              {
+                "type": "paragraph",
+                "html": "Farnesol is een geurallergeen dat voorkomt in de gebruikte sandelhoutolie."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Veilig gebruik"
+              },
+              {
+                "type": "paragraph",
+                "html": "Uitsluitend voor uitwendig gebruik. Zacht inmasseren op de huid. De olie is bedoeld om op de huid te blijven en hoeft niet te worden afgespoeld."
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Niet inslikken.",
+                  "Contact met de ogen en slijmvliezen vermijden.",
+                  "Niet aanbrengen op beschadigde of geïrriteerde huid.",
+                  "Bij contact met de ogen voorzichtig spoelen met ruim water.",
+                  "Bij irritatie of een ongewenste huidreactie het gebruik stopzetten.",
+                  "Buiten het bereik van kinderen bewaren."
+                ]
+              },
+              {
+                "type": "paragraph",
+                "html": "Niet gebruiken bij een bekende allergie voor een van de vermelde ingrediënten."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bewaring"
+              },
+              {
+                "type": "paragraph",
+                "html": "Goed afgesloten, koel en droog bewaren, beschermd tegen direct zonlicht en overmatige warmte."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Houdbaarheid:</strong> 12 maanden na opening."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het batchnummer staat vermeld op het etiket."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verantwoordelijke persoon"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Time For You</strong><br>Stephane Detruyer<br>Oude Staatsbaan 174<br>9991 Adegem, België"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>E-mail:</strong> {{CONTACT_EMAIL}}"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "jobayla",
+        "name": "Jobayla - 100 ml",
+        "priceInCents": 1700,
+        "stockCount": null,
+        "imagePath": "webshop/jobayla.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/jobayla/jojobaolie-met-ylang-ylangbloesems-1.png",
+                "altText": "Gouden jojobaolie omringd door gele ylang-ylangbloemen en groene bladeren"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een verzorgende olie met jojoba en ylang-ylang"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBAYLA combineert de verzorgende basis van jojoba met de zoete, uitgesproken bloemengeur van ylang-ylang. Een lichaamsolie waarin huidverzorging en geur samenkomen, voor een persoonlijk moment van aandacht."
+              },
+              {
+                "type": "paragraph",
+                "html": "De jojoba vormt het zachte fundament. Ylang-ylang voegt een weelderig bloemig accent toe, met een warme, licht fruitige ondertoon. Een combinatie voor wie graag aandacht schenkt aan de huid én aan de beleving van het verzorgen."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Jojoba als dragende basis"
+              },
+              {
+                "type": "paragraph",
+                "html": "Jojobaolie wordt gewonnen uit de zaden van de jojobastruik. Hoewel we haar een olie noemen, is ze van nature een vloeibare was. Haar wasesters vertonen overeenkomsten met de wasachtige bestanddelen van de natuurlijke huidvetten."
+              },
+              {
+                "type": "paragraph",
+                "html": "Als verzorgend ingrediënt helpt jojoba de huid zacht en soepel te houden en vochtverlies te beperken. Ze laat zich gemakkelijk verdelen en vormt zo de dragende basis van JOBAYLA."
+              },
+              {
+                "type": "paragraph",
+                "html": "Ze vormt ook de basis van de andere oliën binnen de Time For You-collectie. Meer informatie over haar eigenschappen en achtergrond vind je bij <a href=\"/webshopje/product/joba\"> <em>Jojoba – de dragende basis</em> </a>."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Ylang-ylang – een warm bloemig karakter"
+              },
+              {
+                "type": "paragraph",
+                "html": "Aan de jojoba werd etherische olie van ylang-ylang (<em>Cananga odorata</em>) toegevoegd. Deze olie wordt gewonnen uit de bloemen van een tropische boom met sterk geurende bloesems."
+              },
+              {
+                "type": "paragraph",
+                "html": "Haar geur is rijk, zoet en bloemig. Warme en licht fruitige nuances geven haar een vol karakter dat mooi samengaat met de jojobabasis."
+              },
+              {
+                "type": "paragraph",
+                "html": "In JOBAYLA geeft ylang-ylang de verzorgende olie haar eigen geurpersoonlijkheid. Hoe je die geur beleeft, blijft persoonlijk: warm en omhullend, uitbundig bloemig of misschien een beetje sensueel."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Een verzorgingsmoment met aandacht"
+              },
+              {
+                "type": "paragraph",
+                "html": "Een beetje olie tussen de handen verdelen en met rustige bewegingen aanbrengen: een eenvoudige handeling die ruimte kan geven aan een moment voor jezelf. De jojoba verzorgt de huid, terwijl het bloemige karakter van ylang-ylang het aanbrengen een eigen sfeer geeft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een olie om te verzorgen.<br>Om even stil te staan bij jezelf.<br>Om met aandacht aan te brengen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Een klein ritueel van zachtheid en zintuiglijkheid."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/jobayla/elegante-ylang-ylang-met-glanzend-groen-blad-2.png",
+                "altText": "Botanische compositie van gele ylang-ylangbloemen met glanzende groene bladeren"
+              },
+              {
+                "type": "paragraph",
+                "html": "JOBAYLA wordt pas bereid bij bestelling. Houd daarom rekening met een korte verwerkingstijd vóór verzending."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lila-lotusornament-met-sierlijke-details-1.png",
+                "altText": "Gouden en lila lotusornament"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "De spirituele betekenis van ylang-ylang"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen de spirituele symboliek wordt ylang-ylang verbonden met hartverbinding, zachtheid en sensualiteit. Ook kwetsbaarheid, geborgenheid en speelse levensvreugde krijgen een plaats in haar betekenis. Een uitnodiging om aandacht voor het lichaam te verbinden met aandacht voor wat je voelt."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Hartverbinding en zelfliefde"
+              },
+              {
+                "type": "paragraph",
+                "html": "Ylang-ylang wordt symbolisch verbonden met het hart en het hartchakra. Daarbij staan liefde ontvangen, nabijheid toelaten en jezelf met zachtheid benaderen centraal. Het openen van het hart verbeeldt ontvankelijkheid en verbondenheid."
+              },
+              {
+                "type": "paragraph",
+                "html": "Zelfliefde krijgt daarin een eenvoudige, menselijke betekenis: aandacht hebben voor je behoeften, je gevoelens serieus nemen en jezelf dezelfde mildheid gunnen die je aan een dierbare zou geven. Wie zich hierin herkent, kan ylang-ylang verbinden met een intentie van liefdevolle aandacht voor zichzelf en anderen."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kwetsbaarheid en het innerlijk kind"
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen een holistische interpretatie wordt ylang-ylang gekoppeld aan het innerlijk kind. Dat beeld verwijst zowel naar kwetsbaarheid en het verlangen naar erkenning als naar spontaniteit, nieuwsgierigheid en verwondering."
+              },
+              {
+                "type": "paragraph",
+                "html": "Ylang-ylang staat hierin symbool voor ruimte geven aan die gevoelige en speelse kanten van jezelf. Voor de wens om je gezien te voelen, jezelf te mogen tonen en opnieuw aandacht te schenken aan wat je plezier geeft. Het innerlijk kind vormt zo een symbolisch aanknopingspunt voor zelfreflectie."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verzachting en geborgenheid"
+              },
+              {
+                "type": "paragraph",
+                "html": "Vertrouwen, geborgenheid en emotionele zachtheid behoren tot de symboliek van ylang-ylang. Ze verbeelden het minder streng vasthouden aan jezelf en het ruimte geven aan gevoelens die aandacht vragen."
+              },
+              {
+                "type": "paragraph",
+                "html": "Loslaten kan binnen die betekenis staan voor de intentie om minder te forceren, een verwachting wat losser te houden of een gevoel te erkennen zonder het meteen te moeten veranderen. Ylang-ylang kan zo een persoonlijk symbool zijn van mildheid en van de behoefte aan een warme, veilige bedding."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Sensualiteit en overgave"
+              },
+              {
+                "type": "paragraph",
+                "html": "Sensualiteit is een terugkerende associatie met ylang-ylang. Binnen spirituele geurbeleving wordt zij verbonden met zintuiglijkheid, intimiteit en het toelaten van plezier. De symbolische verbinding met het sacraal chakra sluit aan bij gevoel, creativiteit en levenslust."
+              },
+              {
+                "type": "paragraph",
+                "html": "Overgave verwijst in deze symboliek naar de bereidheid om even minder te sturen en bewuster aanwezig te zijn bij wat je ervaart. De warmte van een aanraking, een geur die je opmerkt, een beweging die prettig voelt. Met ruimte voor je eigen tempo, wensen en grenzen."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Speelsheid en levensvreugde"
+              },
+              {
+                "type": "paragraph",
+                "html": "Ook vreugde, dankbaarheid en speelsheid krijgen een plaats in de symbolische betekenis van ylang-ylang. Ze sluiten aan bij spontaniteit: ruimte laten voor nieuwsgierigheid, creativiteit en kleine momenten van genieten."
+              },
+              {
+                "type": "paragraph",
+                "html": "Binnen een persoonlijk ritueel kan die symboliek een uitnodiging zijn om stil te staan bij wat je leven kleur geeft. Een dierbare ontmoeting, iets moois dat je opvalt of de eenvoud van een moment waarin er even niets hoeft."
+              },
+              {
+                "type": "paragraph",
+                "html": "Wie zich in deze betekenissen herkent, kan het aanbrengen van JOBAYLA verbinden met een eigen intentie: zachter omgaan met zichzelf, aandacht schenken aan verbondenheid of ruimte maken voor zintuiglijk plezier. Je geeft zelf betekenis aan dit persoonlijke ritueel."
+              },
+              {
+                "type": "paragraph",
+                "html": "Met zachtheid jezelf ontmoeten.<br>Met aandacht ruimte geven aan verbinding en vreugde."
+              },
+              {
+                "type": "image",
+                "imagePath": "webshop/joba/gouden-lotusembleem-met-sierlijke-krullen-2.png",
+                "altText": "Gouden lotusembleem"
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Technische productinformatie"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Kerngegevens"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Productnaam:</strong> JOBAYLA"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Producttype:</strong> Verzorgende leave-on lichaamsolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Inhoud:</strong> 100 ml"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Basisolie:</strong> Jojobaolie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toegevoegde etherische olie:</strong> Ylang-ylang (<em>Cananga odorata</em>)"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Herkomst ylang-ylangolie:</strong> Madagaskar"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Gebruikt plantdeel voor de ylang-ylangolie:</strong> Bloemen"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Extractiemethode van de ylang-ylangolie:</strong> Stoomdestillatie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Uiterlijk:</strong> Vloeibare olie"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Kleur:</strong> Lichtgeel tot goudgeel"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Aroma:</strong> Kenmerkend zoet en bloemig, met een licht fruitige ondertoon"
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Ingrediënten"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Volledige INCI:</strong>"
+              },
+              {
+                "type": "paragraph",
+                "html": "Simmondsia Chinensis Seed Oil, Cananga Odorata Flower Oil, Limonene, Benzyl Benzoate, Benzyl Salicylate, Benzyl Alcohol, Eugenol."
+              },
+              {
+                "type": "paragraph",
+                "html": "Limonene, Benzyl Benzoate, Benzyl Salicylate, Benzyl Alcohol en Eugenol zijn geurallergenen die van nature voorkomen in de gebruikte ylang-ylangolie."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Gebruik"
+              },
+              {
+                "type": "paragraph",
+                "html": "Zacht inmasseren op de huid. Uitsluitend voor uitwendig gebruik."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Bewaring en houdbaarheid"
+              },
+              {
+                "type": "paragraph",
+                "html": "Goed afgesloten, koel en droog bewaren."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Houdbaarheid na opening:</strong> 12 maanden."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Batchnummer:</strong> afzonderlijk vermeld per bereiding."
+              },
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Verantwoordelijke persoon"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Time For You</strong><br>Stephane Detruyer<br>Oude Staatsbaan 174<br>9991 Adegem, België"
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>E-mail:</strong> {{CONTACT_EMAIL}}"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "producten",
+    "name": "Producten",
+    "imagePath": "webshop/bioradix-fytosil-gel.png",
+    "introBlocks": [],
+    "products": [
+      {
+        "slug": "bioradix-fytosil-gel",
+        "name": "Bioradix Fytosil Gel",
+        "priceInCents": 3200,
+        "stockCount": 2,
+        "imagePath": "webshop/bioradix-fytosil-gel.png",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "html": "Fytosil Gel van Bioradix is een innovatieve lichaamsgel die speciaal ontwikkeld is voor het ondersteunen van soepele spieren, pezen en gewrichten. Deze unieke formule combineert de kracht van silicium met MSM en essentiële oliën voor optimale verzorging."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Toepassing:</strong> Voor uitwendig gebruik op de huid, specifiek voor gewrichten, spieren en pezen. Helpt bindweefsel opbouwen en is pijnstillend. Kan toegepast worden bij pijnlijke spieren en gewrichten bv bij artrose, bij sport, fibromyalgie, stramme spieren door foute houding,..."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Gebruik:</strong> Breng de gel 2-3 maal per dag aan en masseer zachtjes in voor een optimale absorptie. Contact met ogen ten zeerste te vermijden. Handen grondig wassen na gebruik."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Contra-indicatie:</strong> Niet geschikt voor zwangere vrouwen noch kinderen onder 3 jaar. Niet gebruiken bij personen die anticoagulantia gebruiken."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Doel:</strong> Ondersteunt soepele gewrichten, spieren en pezen, en wordt ook gebruikt bij zware of vermoeide benen."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Actieve bestanddelen:</strong> Bevat: Monomethylsilanetriol (organisch silicium); Menthol; Methane methylsulfonate (MSM); Essentiële olie van Gaultheria procumbens (wintergroen); Essentiële olie van Gaultheria fragrantissima; Essentiële olie van Laurus nobilis (laurier)"
+              },
+              {
+                "type": "paragraph",
+                "html": "Eindelijk een verlossende gel voor uw alledaags comfort van gewrichten, spieren en pezen! Fytosil is de originele Siliciumgel met MSM en essentiële oliën die dankzij zijn unieke formulatie doorheen de huid geassimileerd wordt. Deze uiterst opneembare vorm van Silicium kan zich immers gemakkelijk binden aan andere moleculen (potentialisator) die hierdoor ook gemakkelijker doorheen de huid opgenomen worden. Voor de meest optimale werking dient de gel enkel lokaal aangebracht te worden zonder in te masseren. De concentratie aan Silicium in het menselijk weefsel vermindert drastisch met de leeftijd. Fytosil Gel van Bioradix biedt een effectieve oplossing voor dagelijks comfort en ondersteuning van uw bewegingsapparaat. De unieke samenstelling met silicium, MSM en essentiële oliën zorgt voor een verfrissende en verzorgende werking, ideaal voor wie last heeft van stijve spieren, zware benen of behoefte heeft aan ondersteuning van het bindweefsel."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>Samenstelling: </strong> Aqua, Monomethylsilanetriol, Cetearyl Ethylhexanoate, Menthol, Capryloyl Glycine, Acrylamide/Ammonium Acrylate Copolymer, Tromethamine, MethylSulfonylMethane (or Dimethyl Sulfone), Parfum, Gaultheria Procumbens Leaf Oil, Gaultheria Fragrantissima Oil, Laurus Nobilis Leaf Oil, Magnesium Palmitoyl Glutamate, Sodium Palmitoyl Sarcosinate, Polyisobutene, Palmitoyl Proline, Amorphophallus Konjac Root Extract, Hydroxyethylcellulose, Polysorbate 20, Linalool, Limonene."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>BELANGRIJK: </strong>Fytosil Gel is een uitwendige verzorgende huidgel. Het is bedoeld als aanvulling, niet als medicijn"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "aroma-s",
+    "name": "Aroma's",
+    "imagePath": "webshop/geurstokjes-bloemen.jpg",
+    "introBlocks": [
+      {
+        "type": "paragraph",
+        "html": "Allerhande geurtjes"
+      }
+    ],
+    "products": [
+      {
+        "slug": "agua-de-florida",
+        "name": "Agua de Florida",
+        "priceInCents": 1350,
+        "stockCount": 2,
+        "imagePath": "webshop/agua-de-florida.jpg",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "html": "Dit is het originele Florida water uit Peru op basis van alcohol. Al vele eeuwen wordt Florida water gebruikt door de Indiaanse bevolking in Zuid-Amerika bij het reinigen van woningen en tempels. Florida water heeft een diepe en frisse geur met een fantastische werking."
+              },
+              {
+                "type": "paragraph",
+                "html": "<strong>FLORIDA WATER / Agua de FLORIDA 270 ML </strong> Dit is het originele Florida water uit Peru op basis van alcohol (en niet op basis van eau de cologne). Het wordt gebruikt bij (schoonmaak) rituelen, sjamanisme en andere occulte toepassingen. De geur is diep, zacht, mysterieus en magisch. Let op: voorzichtig met de huid en ogen. Niet voor inwendig gebruik."
+              },
+              {
+                "type": "paragraph",
+                "html": "WAAROM DE ORIGINELE AGUA DE FLORIDA? Het originele AGUA DE FLORIDA van AlchemiA wordt gemaakt in Peru op basis van Peruaanse rietsuiker alcohol. Er bestaat ook een goedkopere variant op basis van EAU DE COLOGNE. Deze goedkopere variant heeft een geheel andere samenstelling, ruikt veel minder fris en reinigt energetisch niet zo grondig als het originele AGUA DE FLORIDA. De meeste sjamanen gebruiken de originele AGUA DE FLORIDA voor hun reinigingen en ceremonies."
+              },
+              {
+                "type": "paragraph",
+                "html": "Het etiket van beide flesjes lijkt erg op elkaar, vandaar soms de verwarring. Als u zeker wilt zijn dat u de originele variant heeft, dan kunt u dit zien op het etiket. Hier staat namelijk in blauwe letters voorop AGUA DE FLORIDA."
+              },
+              {
+                "type": "paragraph",
+                "html": "Onderdelen van de geur zijn citrus- en kruidige tonen samen met kruiden- en bloemenondertonen. Deze heerlijke elementen worden geleverd door Bergamot, Neroli, Citroen, Kruidnagel, Kaneel, Lavendel, Roos en Oranje bloem. De geur en werking van Agua de Florida water is diep, fris, mysterieus en magisch."
+              },
+              {
+                "type": "paragraph",
+                "html": "WAARSCHUWING: Niet om in te nemen. Brandbaar. Pas op met open vuur. Alleen gebruiken in goed geventileerde ruimtes. Buiten het bereik van kinderen en huisdieren houden. Buiten bereik houden van ontvlambare materialen. Vermijd contact met huid en kleding. Kan allergische reacties veroorzaken. Florida Water kan gesprenkeld worden in ruimtes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "geurstokjes-bloemen",
+        "name": "Geurstokjes Bloemen",
+        "priceInCents": 1300,
+        "stockCount": 2,
+        "imagePath": "webshop/geurstokjes-bloemen.jpg",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "html": "Deze exclusieve home fragrance (95 ml) is 100% natuurlijk. Een heerlijke en natuurlijke geur in huis voor continue reiniging van de ruimte. Zet de stokjes in de vloeistof en de geur verspreidt zich binnen enkele dagen door de ruimte."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "palo-santo",
+        "name": "Palo Santo",
+        "priceInCents": 450,
+        "stockCount": 9,
+        "imagePath": "webshop/palo-santo.jpg",
+        "descriptionSections": [
+          {
+            "blocks": [
+              {
+                "type": "paragraph",
+                "html": "Palo Santo (Heilig Hout) gebruik je net als wierook. Dit 100% zuivere hout heeft een heerlijke en zoete geur als het wordt aangestoken. Er wordt alleen sprokkelhout gebruikt. Palo Santo wordt in Zuid-Amerika gebruikt bij rituelen en om negatieve energie te verwijderen, maar ook gewoon omdat het heerlijk ruikt. Dit Heilige Hout uit het Andes gebied wordt lokaal gewonnen met respect voor de natuur en volgens de principes van Fair Trade. Er worden alleen takken gebruikt die op natuurlijke wijze van de bomen vallen. Het hout rijpt vervolgens 4-10 jaar voordat de magische geur vrijkomt. Gebruik: steek de Palo Santo aan en laat het even branden. Blaas vervolgens zodat het hout gaat gloeien (zoals op een kooltje). Het hout gloeit eventjes, maar dat is meestal al voldoende voor de lekkere geur. Dit in tegenstelling tot wierook dat continue brandt. Gewicht ca. 25 gram."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

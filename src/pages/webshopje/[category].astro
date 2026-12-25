@@ -1,0 +1,41 @@
+---
+import type { GetStaticPaths } from 'astro';
+import '../../styles/webshop.css';
+import SubPageLayout from '../../layouts/SubPageLayout.astro';
+import ContentBlocks from '../../components/ContentBlocks.astro';
+import ShopProductCard from '../../components/ShopProductCard.astro';
+import { SHOP_CONTENT } from '../../config/shopContent';
+import { SHOP_CATEGORIES, SHOP_PATH } from '../../lib/shopCatalog';
+import { buildSitePath } from '../../lib/sitePaths';
+import type { ShopCategory } from '../../types/contentTypes';
+
+export const getStaticPaths = (() =>
+  SHOP_CATEGORIES.map((category) => ({
+    params: { category: category.slug },
+    props: { category },
+  }))) satisfies GetStaticPaths;
+
+interface Props {
+  category: ShopCategory;
+}
+
+const { category } = Astro.props;
+---
+
+<SubPageLayout title={`${category.name} | ${SHOP_CONTENT.pageHeading}`} heading={category.name} bannerKey="shop">
+  <a class="sub-page__back-link" slot="before-heading" href={buildSitePath(SHOP_PATH)}>
+    ← {SHOP_CONTENT.backToShopLabel}
+  </a>
+
+  {
+    category.introBlocks.length > 0 && (
+      <div class="shop-category__intro">
+        <ContentBlocks blocks={category.introBlocks} />
+      </div>
+    )
+  }
+
+  <ul class="shop-grid">
+    {category.products.map((product) => <ShopProductCard product={product} />)}
+  </ul>
+</SubPageLayout>

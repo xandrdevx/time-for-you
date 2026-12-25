@@ -1,0 +1,123 @@
+---
+import BackofficeLayout from '../../layouts/BackofficeLayout.astro';
+import { BACKOFFICE_CONTENT, BACKOFFICE_SAVED_PARAMETER } from '../../config/backofficeConfig';
+import { DEPLOY_HOOK_URL, SITE_DATABASE } from '../../lib/backoffice/backofficeEnvironment';
+import { BACKOFFICE_SHOP_PATH } from '../../lib/backoffice/backofficePaths';
+import { formatPriceInput, parsePriceInput, parseStockInput } from '../../lib/backoffice/priceInput';
+import { requestSiteRebuild } from '../../lib/backoffice/siteRebuild';
+import { ShopProductsRepository, type ShopProductPricing } from '../../lib/database/shopProductsRepository';
+import { SHOP_CATEGORIES } from '../../lib/shopCatalog';
+import { buildSitePath } from '../../lib/sitePaths';
+
+export const prerender = false;
+
+const PRICE_FIELD_PREFIX = 'price:';
+const STOCK_FIELD_PREFIX = 'stock:';
+
+// Text typed into a field that could not be saved, by field name
+const rejectedInputs = new Map<string, string>();
+let errorMessage: string | undefined;
+
+if (Astro.request.method === 'POST') {
+  const formData = await Astro.request.formData();
+  const productPricings: ShopProductPricing[] = [];
+
+  for (const product of SHOP_CATEGORIES.flatMap((category) => category.products)) {
+    const priceFieldName = `${PRICE_FIELD_PREFIX}${product.slug}`;
+    const stockFieldName = `${STOCK_FIELD_PREFIX}${product.slug}`;
+    const priceText = String(formData.get(priceFieldName) ?? '');
+    const stockText = String(formData.get(stockFieldName) ?? '');
+    const priceInCents = parsePriceInput(priceText);
+    const stockCount = parseStockInput(stockText);
+
+    if (priceInCents === undefined) {
+      errorMessage = BACKOFFICE_CONTENT.invalidPriceMessage;
+    } else if (stockCount === undefined) {
+      errorMessage = BACKOFFICE_CONTENT.invalidStockMessage;
+    } else {
+      productPricings.push({ productSlug: product.slug, priceInCents, stockCount });
+    }
+    rejectedInputs.set(priceFieldName, priceText);
+    rejectedInputs.set(stockFieldName, stockText);
+  }
+
+  if (!errorMessage) {
+    await new ShopProductsRepository(SITE_DATABASE).saveAll(productPricings);
+    const isRebuildRequested = await requestSiteRebuild(DEPLOY_HOOK_URL);
+    return Astro.redirect(
+      `${buildSitePath(BACKOFFICE_SHOP_PATH)}?${BACKOFFICE_SAVED_PARAMETER}=${isRebuildRequested ? 'rebuild' : 'true'}`,
+    );
+  }
+}
+
+const savedParameter = Astro.url.searchParams.get(BACKOFFICE_SAVED_PARAMETER);
+const notice =
+  savedParameter === null
+    ? undefined
+    : savedParameter === 'rebuild'
+      ? `${BACKOFFICE_CONTENT.savedMessage} ${BACKOFFICE_CONTENT.rebuildMessage}`
+      : BACKOFFICE_CONTENT.savedMessage;
+---
+
+<BackofficeLayout
+  heading={BACKOFFICE_CONTENT.shopHeading}
+  intro={BACKOFFICE_CONTENT.shopIntro}
+  notice={notice}
+  errorMessage={errorMessage}
+  showBackLink
+>
+  <form class="backoffice-form" method="post">
+    {
+      SHOP_CATEGORIES.map((category) => (
+        <fieldset class="backoffice-form__group">
+          <legend class="backoffice-form__legend">{category.name}</legend>
+          <table class="backoffice-table">
+            <thead>
+              <tr>
+                <th scope="col">{BACKOFFICE_CONTENT.productColumnLabel}</th>
+                <th scope="col">{BACKOFFICE_CONTENT.priceColumnLabel}</th>
+                <th scope="col">{BACKOFFICE_CONTENT.stockColumnLabel}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {category.products.map((product) => {
+                const priceFieldName = `${PRICE_FIELD_PREFIX}${product.slug}`;
+                const stockFieldName = `${STOCK_FIELD_PREFIX}${product.slug}`;
+                return (
+                  <tr>
+                    <th scope="row">{product.name}</th>
+                    <td>
+                      <input
+                        class="backoffice-field__input backoffice-field__input--price"
+                        name={priceFieldName}
+                        type="text"
+                        inputmode="decimal"
+                        aria-label={`${BACKOFFICE_CONTENT.priceColumnLabel} ${product.name}`}
+                        value={rejectedInputs.get(priceFieldName) ?? formatPriceInput(product.priceInCents)}
+                        required
+                      />
+                    </td>
+                    <td>
+                      <input
+                        class="backoffice-field__input backoffice-field__input--price"
+                        name={stockFieldName}
+                        type="text"
+                        inputmode="numeric"
+                        aria-label={`${BACKOFFICE_CONTENT.stockColumnLabel} ${product.name}`}
+                        value={rejectedInputs.get(stockFieldName) ?? (product.stockCount === null ? '' : String(product.stockCount))}
+                      />
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </fieldset>
+      ))
+    }
+
+    <div class="backoffice-form__actions">
+      <button class="button" type="submit">{BACKOFFICE_CONTENT.saveLabel}</button>
+    </div>
+  </form>
+</BackofficeLayout>

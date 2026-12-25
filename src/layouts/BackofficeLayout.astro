@@ -1,0 +1,57 @@
+---
+import '../styles/global.css';
+import '../styles/backoffice.css';
+import { BACKOFFICE_CONTENT, BACKOFFICE_PATH } from '../config/backofficeConfig';
+import { SITE_NAME } from '../config/siteConfig';
+import { BACKOFFICE_SHOP_PATH } from '../lib/backoffice/backofficePaths';
+import { buildSitePath } from '../lib/sitePaths';
+
+// Shell of every backoffice page: its own plain header instead of the public navigation and footer.
+interface Props {
+  heading: string;
+  intro?: string;
+  // Confirmation shown after a save
+  notice?: string;
+  errorMessage?: string;
+  showBackLink?: boolean;
+}
+
+const { heading, intro, notice, errorMessage, showBackLink = false } = Astro.props;
+---
+
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{heading} | {BACKOFFICE_CONTENT.title} {SITE_NAME}</title>
+  </head>
+  <body class="backoffice">
+    <header class="backoffice__header">
+      <a class="backoffice__brand" href={buildSitePath(BACKOFFICE_PATH)}>
+        {BACKOFFICE_CONTENT.title} <span class="backoffice__brand-site">{SITE_NAME}</span>
+      </a>
+      <nav class="backoffice__navigation" aria-label={BACKOFFICE_CONTENT.title}>
+        <a href={buildSitePath(BACKOFFICE_PATH)}>{BACKOFFICE_CONTENT.textsHeading}</a>
+        <a href={buildSitePath(BACKOFFICE_SHOP_PATH)}>{BACKOFFICE_CONTENT.shopLinkLabel}</a>
+        <a href={buildSitePath('/')} target="_blank" rel="noopener">{BACKOFFICE_CONTENT.viewSiteLabel}</a>
+      </nav>
+    </header>
+
+    <main class="backoffice__main">
+      {
+        showBackLink && (
+          <a class="backoffice__back-link" href={buildSitePath(BACKOFFICE_PATH)}>
+            ← {BACKOFFICE_CONTENT.backToOverviewLabel}
+          </a>
+        )
+      }
+      <h1 class="backoffice__heading">{heading}</h1>
+      {intro && <p class="backoffice__intro">{intro}</p>}
+      {notice && <p class="backoffice__notice" role="status">{notice}</p>}
+      {errorMessage && <p class="backoffice__notice backoffice__notice--error" role="alert">{errorMessage}</p>}
+      <slot />
+    </main>
+  </body>
+</html>

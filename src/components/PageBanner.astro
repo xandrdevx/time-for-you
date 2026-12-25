@@ -1,0 +1,29 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import '../styles/page-banner.css';
+import { PAGE_BANNER } from '../config/siteConfig';
+
+// Full-width banner photo directly under the navbar, in the normal flow and without text over it.
+interface Props {
+  image: ImageMetadata;
+  altText: string;
+  // CSS object-position: which part of the photo stays in view when it is cropped to the banner strip
+  focus?: string;
+  loading?: 'eager' | 'lazy';
+}
+
+const { image, altText, focus, loading = 'eager' } = Astro.props;
+const focusStyle = focus ? `--page-banner-focus: ${focus}` : undefined;
+---
+
+<figure class="page-banner" style={focusStyle}>
+  <Image
+    class="page-banner__image"
+    src={image}
+    alt={altText}
+    widths={PAGE_BANNER.responsiveWidths}
+    sizes={PAGE_BANNER.sizes}
+    loading={loading}
+  />
+</figure>

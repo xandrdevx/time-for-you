@@ -1,0 +1,51 @@
+---
+import { Image } from 'astro:assets';
+import '../styles/who-am-i.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
+import PageBanner from '../components/PageBanner.astro';
+import { SITE_CLOSING_LINE } from '../config/siteConfig';
+import { WHO_AM_I_BANNER, WHO_AM_I_CONTENT, WHO_AM_I_IMAGE } from '../config/whoAmIContent';
+---
+
+<BaseLayout title={WHO_AM_I_CONTENT.pageHeading}>
+  <PageBanner
+    image={WHO_AM_I_BANNER.image}
+    altText={WHO_AM_I_BANNER.altText}
+    focus={WHO_AM_I_BANNER.focus}
+  />
+
+  <section class="who-am-i">
+    <div class="who-am-i__layout">
+      <div class="who-am-i__text">
+        <h1 class="who-am-i__heading">{WHO_AM_I_CONTENT.pageHeading}</h1>
+        <p class="who-am-i__paragraph">{WHO_AM_I_CONTENT.welcomeLine}</p>
+        {
+          WHO_AM_I_CONTENT.paragraphs.map((paragraphLines) => (
+            <p class="who-am-i__paragraph">
+              {paragraphLines.map((line, lineIndex) => (
+                <>
+                  {lineIndex > 0 && <br />}
+                  {line}
+                </>
+              ))}
+            </p>
+          ))
+        }
+        <p class="who-am-i__closing">{SITE_CLOSING_LINE}</p>
+      </div>
+
+      <figure class="who-am-i__photo">
+        <Image
+          class="who-am-i__image"
+          src={WHO_AM_I_IMAGE.image}
+          alt={WHO_AM_I_IMAGE.altText}
+          width={WHO_AM_I_IMAGE.displayWidth}
+          height={WHO_AM_I_IMAGE.displayHeight}
+        />
+      </figure>
+    </div>
+  </section>
+
+  <NewsletterSignup />
+</BaseLayout>

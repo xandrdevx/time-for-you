@@ -1,0 +1,131 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import '../../styles/reviews.css';
+import SubPageLayout from '../../layouts/SubPageLayout.astro';
+import { FEEDBACK_FORM_ANCHOR } from '../../config/contactContent';
+import {
+  REVIEW_COLLAPSE_CHARACTER_LIMIT,
+  REVIEW_MAXIMUM_RATING,
+  REVIEWS_CONTENT,
+  REVIEWS_PATH,
+  REVIEWS_PER_PAGE,
+} from '../../config/reviewsContent';
+import { CONTACT_PAGE } from '../../config/siteConfig';
+import { formatLongDate } from '../../lib/dateFormatting';
+import { REVIEWS } from '../../lib/reviews';
+import { buildSitePath } from '../../lib/sitePaths';
+import type { Review } from '../../types/contentTypes';
+
+// One static page per REVIEWS_PER_PAGE reviews: /recensies, /recensies/2, ...
+export const getStaticPaths = (({ paginate }) =>
+  paginate(REVIEWS, { pageSize: REVIEWS_PER_PAGE })) satisfies GetStaticPaths;
+
+interface Props {
+  page: Page<Review>;
+}
+
+const { page } = Astro.props;
+const FIRST_PAGE_NUMBER = 1;
+const pageNumbers = Array.from({ length: page.lastPage }, (_unused, pageIndex) => pageIndex + FIRST_PAGE_NUMBER);
+
+function buildReviewsPagePath(pageNumber: number): string {
+  return buildSitePath(pageNumber === FIRST_PAGE_NUMBER ? REVIEWS_PATH : `${REVIEWS_PATH}/${pageNumber}`);
+}
+
+function getReviewLength(review: Review): number {
+  return review.paragraphs.join(' ').length;
+}
+
+function buildRatingLabel(rating: number): string {
+  return `${rating} op ${REVIEW_MAXIMUM_RATING} sterren`;
+}
+
+const STAR_CHARACTER = '★';
+const submitReviewPath = `${buildSitePath(CONTACT_PAGE.path)}${FEEDBACK_FORM_ANCHOR}`;
+---
+
+<SubPageLayout title={REVIEWS_CONTENT.pageHeading} bannerKey="reviews">
+  <p class="reviews__submit">
+    <a class="button" href={submitReviewPath}>{REVIEWS_CONTENT.submitReviewLabel}</a>
+  </p>
+
+  <ul class="reviews__grid">
+    {
+      page.data.map((review) => {
+        const isLongReview = getReviewLength(review) > REVIEW_COLLAPSE_CHARACTER_LIMIT;
+        return (
+          <li class="review-card">
+            <article class="review-card__article">
+              <p class="review-card__rating" role="img" aria-label={buildRatingLabel(review.rating)}>
+                {STAR_CHARACTER.repeat(review.rating)}
+              </p>
+              <blockquote
+                class:list={['review-card__text', { 'review-card__text--collapsed': isLongReview }]}
+              >
+                {review.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+              </blockquote>
+              {isLongReview && (
+                <button
+                  class="review-card__toggle"
+                  type="button"
+                  aria-expanded="false"
+                  data-read-more-label={REVIEWS_CONTENT.readMoreLabel}
+                  data-read-less-label={REVIEWS_CONTENT.readLessLabel}
+                >
+                  {REVIEWS_CONTENT.readMoreLabel}
+                </button>
+              )}
+              <footer class="review-card__footer">
+                <span class="review-card__author">{review.author}</span>
+                <time class="review-card__date" datetime={review.date}>{formatLongDate(review.date)}</time>
+              </footer>
+            </article>
+          </li>
+        );
+      })
+    }
+  </ul>
+
+  {
+    page.lastPage > FIRST_PAGE_NUMBER && (
+      <nav class="reviews__pagination" aria-label={REVIEWS_CONTENT.paginationLabel}>
+        {page.url.prev && (
+          <a class="reviews__page-link" href={buildReviewsPagePath(page.currentPage - 1)} rel="prev">
+            {REVIEWS_CONTENT.previousPageLabel}
+          </a>
+        )}
+        {pageNumbers.map((pageNumber) => (
+          <a
+            class="reviews__page-link"
+            href={buildReviewsPagePath(pageNumber)}
+            aria-current={pageNumber === page.currentPage ? 'page' : undefined}
+          >
+            {pageNumber}
+          </a>
+        ))}
+        {page.url.next && (
+          <a class="reviews__page-link" href={buildReviewsPagePath(page.currentPage + 1)} rel="next">
+            {REVIEWS_CONTENT.nextPageLabel}
+          </a>
+        )}
+      </nav>
+    )
+  }
+</SubPageLayout>
+
+<script>
+  const COLLAPSED_CLASS = 'review-card__text--collapsed';
+
+  // "Lees meer" / "Toon minder": without JavaScript the full text simply stays hidden behind the fade,
+  // so the collapsed state is only applied once this script runs.
+  document.querySelectorAll<HTMLButtonElement>('.review-card__toggle').forEach((toggleButton) => {
+    const reviewText = toggleButton.previousElementSibling;
+    toggleButton.addEventListener('click', () => {
+      const isExpanded = toggleButton.getAttribute('aria-expanded') === 'true';
+      reviewText?.classList.toggle(COLLAPSED_CLASS, isExpanded);
+      toggleButton.setAttribute('aria-expanded', String(!isExpanded));
+      toggleButton.textContent =
+        (isExpanded ? toggleButton.dataset.readMoreLabel : toggleButton.dataset.readLessLabel) ?? '';
+    });
+  });
+</script>

@@ -1,0 +1,16 @@
+/* Shared full-width banner photo under the navbar (Wie ben ik, Behandelingen), in the normal flow and without
+   text over it. Fixed strip height (as on the original wbi-banner.png); the photo is cropped to fill it.
+   Each page can set --page-banner-focus (object-position) to keep the important part in view. */
+.page-banner {
+  --page-banner-height: clamp(10rem, 28vw, 22rem);
+  --page-banner-default-focus: center;
+
+  margin: 0;
+}
+
+.page-banner__image {
+  width: 100%;
+  height: var(--page-banner-height);
+  object-fit: cover;
+  object-position: var(--page-banner-focus, var(--page-banner-default-focus));
+}

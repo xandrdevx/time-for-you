@@ -1,0 +1,39 @@
+---
+import '../styles/sub-page.css';
+import BaseLayout from './BaseLayout.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
+import PageBanner from '../components/PageBanner.astro';
+import type { PageBannerKey } from '../config/pageBannerConfig';
+import { getPageBanner } from '../lib/pageBanners';
+
+// Shared shape of every sub-page: banner photo under the navbar, then a grey band with a white panel that
+// holds the page heading and the page's own content, then the newsletter signup.
+interface Props {
+  title: string;
+  // Visible page heading; defaults to the title
+  heading?: string;
+  intro?: string;
+  description?: string;
+  bannerKey: PageBannerKey;
+}
+
+const { title, heading = title, intro, description, bannerKey } = Astro.props;
+const banner = getPageBanner(bannerKey);
+---
+
+<BaseLayout title={title} description={description}>
+  {banner && <PageBanner image={banner.image} altText={banner.altText} focus={banner.focus} />}
+
+  <section class="sub-page">
+    <div class="sub-page__panel">
+      <header class="sub-page__intro">
+        <slot name="before-heading" />
+        <h1 class="sub-page__heading">{heading}</h1>
+        {intro && <p class="sub-page__intro-text">{intro}</p>}
+      </header>
+      <slot />
+    </div>
+  </section>
+
+  <NewsletterSignup />
+</BaseLayout>

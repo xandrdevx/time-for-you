@@ -1,0 +1,203 @@
+/* Backoffice (/admin): plain, form-first pages for the site owner. Builds on the global theme tokens. */
+
+.backoffice {
+  --backoffice-max-width: 56rem;
+  --backoffice-price-input-width: 7rem;
+
+  background: var(--color-section-grey);
+}
+
+.backoffice__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background: var(--block-teal-dark);
+  color: var(--color-white);
+}
+
+.backoffice__header a {
+  color: inherit;
+}
+
+.backoffice__brand {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.backoffice__brand-site {
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.backoffice__navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+}
+
+.backoffice__main {
+  max-width: var(--backoffice-max-width);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-3) var(--space-6);
+}
+
+.backoffice__back-link {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+}
+
+.backoffice__heading {
+  font-size: var(--font-size-section-heading);
+}
+
+.backoffice__intro {
+  color: var(--color-text-soft);
+}
+
+.backoffice__notice {
+  padding: var(--space-3);
+  border-left: 4px solid var(--block-teal);
+  border-radius: var(--radius-small);
+  background: var(--block-mint);
+}
+
+.backoffice__notice--error {
+  border-left-color: var(--color-accent-red);
+  background: var(--block-cream);
+}
+
+.backoffice-group,
+.backoffice-form__group {
+  margin: 0 0 var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-medium);
+  background: var(--color-white);
+}
+
+.backoffice-group__heading,
+.backoffice-form__legend {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.backoffice-form__legend {
+  padding: 0 var(--space-2);
+}
+
+.backoffice-group__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.backoffice-group__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--tap-target-size);
+  padding: var(--space-2) 0;
+  border-top: 1px solid var(--color-line);
+  color: var(--block-teal-dark);
+  text-decoration: none;
+}
+
+.backoffice-group__link:hover {
+  text-decoration: underline;
+}
+
+.backoffice-group__badge {
+  margin-left: var(--space-2);
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-small);
+  background: var(--block-cream);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.backoffice-field {
+  margin-bottom: var(--space-3);
+}
+
+.backoffice-field__label {
+  display: block;
+  margin-bottom: var(--space-1);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.backoffice-field__input {
+  width: 100%;
+  min-height: var(--tap-target-size);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-small);
+  background: var(--color-white);
+  color: var(--color-text);
+  font: inherit;
+  line-height: 1.5;
+}
+
+.backoffice-field__input:focus {
+  border-color: var(--block-teal);
+  outline: 2px solid var(--block-turquoise);
+}
+
+.backoffice-field--changed .backoffice-field__input {
+  border-color: var(--block-turquoise);
+}
+
+.backoffice-field__input--price {
+  max-width: var(--backoffice-price-input-width);
+}
+
+textarea.backoffice-field__input {
+  resize: vertical;
+}
+
+.backoffice-field__default {
+  margin: var(--space-1) 0 0;
+  color: var(--color-text-soft);
+  font-size: 0.875rem;
+  white-space: pre-wrap;
+}
+
+.backoffice-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.backoffice-table th,
+.backoffice-table td {
+  padding: var(--space-2);
+  border-top: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.backoffice-table thead th {
+  border-top: 0;
+  font-size: 0.9375rem;
+}
+
+.backoffice-table tbody th {
+  font-weight: 400;
+}
+
+/* The save button stays in view while scrolling through a long page of fields */
+.backoffice-form__actions {
+  position: sticky;
+  bottom: 0;
+  padding: var(--space-3) 0;
+  background: var(--color-section-grey);
+}

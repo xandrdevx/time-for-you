@@ -1,0 +1,31 @@
+---
+import '../styles/contact.css';
+import SubPageLayout from '../layouts/SubPageLayout.astro';
+import ConfiguredForm from '../components/ConfiguredForm.astro';
+import { BOOKING_FORM, CONTACT_CONTENT, FEEDBACK_FORM } from '../config/contactContent';
+import { CONTACT_DETAILS, CONTACT_PAGE } from '../config/siteConfig';
+---
+
+<SubPageLayout title={CONTACT_PAGE.label} heading={CONTACT_CONTENT.pageHeading} bannerKey="contact">
+  <div class="contact">
+    <div class="contact__forms">
+      <ConfiguredForm form={BOOKING_FORM} />
+      <ConfiguredForm form={FEEDBACK_FORM} />
+    </div>
+
+    <aside class="contact__details" aria-labelledby="contact-details-heading">
+      <h2 class="contact__details-heading" id="contact-details-heading">{CONTACT_CONTENT.detailsHeading}</h2>
+      <dl class="contact__details-list">
+        <dt>{CONTACT_CONTENT.emailLabel}</dt>
+        <dd><a href={`mailto:${CONTACT_DETAILS.email}`}>{CONTACT_DETAILS.email}</a></dd>
+        <dt>{CONTACT_CONTENT.addressLabel}</dt>
+        <dd>
+          {CONTACT_DETAILS.streetAddress}<br />
+          {CONTACT_DETAILS.postalCodeAndCity}
+        </dd>
+        <dt>{CONTACT_CONTENT.phoneLabel}</dt>
+        <dd><a href={CONTACT_DETAILS.phoneLink}>{CONTACT_DETAILS.phoneSpaced}</a></dd>
+      </dl>
+    </aside>
+  </div>
+</SubPageLayout>

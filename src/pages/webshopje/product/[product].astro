@@ -1,0 +1,69 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { Image } from 'astro:assets';
+import '../../../styles/webshop.css';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import ContentBlocks from '../../../components/ContentBlocks.astro';
+import { SHOP_CONTENT, SHOP_IMAGE_WIDTHS } from '../../../config/shopContent';
+import { CONTACT_PAGE } from '../../../config/siteConfig';
+import { findContentImage, limitImageWidth } from '../../../lib/contentImages';
+import { formatPrice } from '../../../lib/priceFormatting';
+import { buildShopCategoryPath, SHOP_PRODUCTS, type ShopProductWithCategory } from '../../../lib/shopCatalog';
+import { buildSitePath } from '../../../lib/sitePaths';
+
+export const getStaticPaths = (() =>
+  SHOP_PRODUCTS.map((productWithCategory) => ({
+    params: { product: productWithCategory.product.slug },
+    props: productWithCategory,
+  }))) satisfies GetStaticPaths;
+
+type Props = ShopProductWithCategory;
+
+const { product, category } = Astro.props;
+const image = findContentImage(product.imagePath);
+---
+
+<SubPageLayout title={`${product.name} | ${SHOP_CONTENT.pageHeading}`} heading={product.name} bannerKey="shop">
+  <a class="sub-page__back-link" slot="before-heading" href={buildSitePath(buildShopCategoryPath(category.slug))}>
+    ← {SHOP_CONTENT.backToCategoryLabel} {category.name}
+  </a>
+
+  <div class="shop-product">
+    {
+      image && (
+        <figure class="shop-product__photo">
+          <Image
+            class="shop-product__image"
+            src={image}
+            alt={product.name}
+            width={limitImageWidth(image, SHOP_IMAGE_WIDTHS.productDetail)}
+            loading="eager"
+          />
+        </figure>
+      )
+    }
+    <div class="shop-product__summary">
+      <p class="shop-product__price">
+        {formatPrice(product.priceInCents)}{' '}
+        <span class="shop-card__unit">{SHOP_CONTENT.pricePerUnitLabel}</span>
+      </p>
+      {
+        product.stockCount !== null && (
+          <p class="shop-card__stock">
+            {product.stockCount} {SHOP_CONTENT.stockLabel}
+          </p>
+        )
+      }
+      <!-- Ordering goes through the contact page until the cart and payment flow exist. -->
+      <a class="button" href={buildSitePath(CONTACT_PAGE.path)}>{SHOP_CONTENT.orderLabel}</a>
+    </div>
+  </div>
+
+  {
+    product.descriptionSections.map((section) => (
+      <section class="shop-product__section">
+        <ContentBlocks blocks={section.blocks} />
+      </section>
+    ))
+  }
+</SubPageLayout>

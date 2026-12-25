@@ -1,0 +1,137 @@
+---
+import BackofficeLayout from '../../../layouts/BackofficeLayout.astro';
+import { BACKOFFICE_CONTENT, BACKOFFICE_SAVED_PARAMETER } from '../../../config/backofficeConfig';
+import { DEPLOY_HOOK_URL, SITE_DATABASE } from '../../../lib/backoffice/backofficeEnvironment';
+import { buildBackofficeSectionPath } from '../../../lib/backoffice/backofficePaths';
+import {
+  buildFieldLabel,
+  containsMarkup,
+  countTextareaRows,
+  needsMultilineInput,
+} from '../../../lib/backoffice/fieldPresentation';
+import { formatPriceInput, parsePriceInput } from '../../../lib/backoffice/priceInput';
+import { requestSiteRebuild } from '../../../lib/backoffice/siteRebuild';
+import { ContentOverridesRepository } from '../../../lib/database/contentOverridesRepository';
+import { readFieldValue, type ContentFieldValue } from '../../../lib/editableContent/contentFields';
+import { findEditableSection, type EditableField } from '../../../lib/editableContent/editableContentRegistry';
+import { buildSitePath } from '../../../lib/sitePaths';
+
+export const prerender = false;
+
+const HTTP_STATUS_NOT_FOUND = 404;
+const CARRIAGE_RETURN_PATTERN = /\r\n?/g;
+
+const section = findEditableSection(Astro.params.section);
+if (!section) {
+  return new Response(null, { status: HTTP_STATUS_NOT_FOUND });
+}
+
+// Text typed into a field that could not be saved, so the owner does not lose it
+const rejectedInputs = new Map<string, string>();
+let errorMessage: string | undefined;
+
+if (Astro.request.method === 'POST') {
+  const formData = await Astro.request.formData();
+  const valuesToStore = new Map<string, ContentFieldValue>();
+  const keysToRemove: string[] = [];
+
+  for (const field of section.fields) {
+    const submittedText = formData.get(field.contentKey);
+    if (typeof submittedText !== 'string') {
+      continue;
+    }
+    // Browsers submit line breaks as CR LF; the content uses LF
+    const inputText = submittedText.replace(CARRIAGE_RETURN_PATTERN, '\n');
+    const value = field.kind === 'price' ? parsePriceInput(inputText) : inputText;
+
+    if (value === undefined) {
+      rejectedInputs.set(field.contentKey, inputText);
+      errorMessage = BACKOFFICE_CONTENT.invalidPriceMessage;
+    } else if (value === field.defaultValue) {
+      keysToRemove.push(field.contentKey);
+    } else {
+      valuesToStore.set(field.contentKey, value);
+    }
+  }
+
+  if (!errorMessage) {
+    await new ContentOverridesRepository(SITE_DATABASE).saveChanges(valuesToStore, keysToRemove);
+    const isRebuildRequested = await requestSiteRebuild(DEPLOY_HOOK_URL);
+    const savedPath = `${buildSitePath(buildBackofficeSectionPath(section.slug))}?${BACKOFFICE_SAVED_PARAMETER}=${isRebuildRequested ? 'rebuild' : 'true'}`;
+    return Astro.redirect(savedPath);
+  }
+}
+
+const savedParameter = Astro.url.searchParams.get(BACKOFFICE_SAVED_PARAMETER);
+const notice =
+  savedParameter === null
+    ? undefined
+    : savedParameter === 'rebuild'
+      ? `${BACKOFFICE_CONTENT.savedMessage} ${BACKOFFICE_CONTENT.rebuildMessage}`
+      : BACKOFFICE_CONTENT.savedMessage;
+
+function getInputText(field: EditableField): string {
+  const rejectedInput = rejectedInputs.get(field.contentKey);
+  if (rejectedInput !== undefined) {
+    return rejectedInput;
+  }
+  const value = readFieldValue(field);
+  return typeof value === 'number' ? formatPriceInput(value) : value;
+}
+
+function getDefaultText(field: EditableField): string {
+  return typeof field.defaultValue === 'number' ? formatPriceInput(field.defaultValue) : field.defaultValue;
+}
+
+// Fields grouped under the content they belong to (e.g. "Welkomsttekst"), in page order
+const sourceLabels = [...new Set(section.fields.map((field) => field.sourceLabel))];
+const fieldGroups = sourceLabels.map((sourceLabel) => ({
+  sourceLabel,
+  fields: section.fields.filter((field) => field.sourceLabel === sourceLabel),
+}));
+const hasMarkupFields = section.fields.some((field) => field.kind === 'text' && containsMarkup(String(field.defaultValue)));
+---
+
+<BackofficeLayout heading={section.label} notice={notice} errorMessage={errorMessage} showBackLink>
+  {hasMarkupFields && <p class="backoffice__intro">{BACKOFFICE_CONTENT.htmlHint}</p>}
+
+  <form class="backoffice-form" method="post">
+    {
+      fieldGroups.map(({ sourceLabel, fields }) => (
+        <fieldset class="backoffice-form__group">
+          <legend class="backoffice-form__legend">{sourceLabel}</legend>
+          {fields.map((field, fieldIndex) => {
+            const inputId = `${sourceLabel}-${fieldIndex}`.replaceAll(/\s+/g, '-');
+            const inputText = getInputText(field);
+            const defaultText = getDefaultText(field);
+            const isChanged = readFieldValue(field) !== field.defaultValue;
+            return (
+              <div class:list={['backoffice-field', { 'backoffice-field--changed': isChanged }]}>
+                <label class="backoffice-field__label" for={inputId}>
+                  {buildFieldLabel(field)}
+                  {isChanged && <span class="backoffice-group__badge">{BACKOFFICE_CONTENT.changedLabel}</span>}
+                </label>
+                {field.kind === 'price' ? (
+                  <input class="backoffice-field__input backoffice-field__input--price" id={inputId} name={field.contentKey} type="text" inputmode="decimal" value={inputText} required />
+                ) : needsMultilineInput(defaultText) || needsMultilineInput(inputText) ? (
+                  <textarea class="backoffice-field__input" id={inputId} name={field.contentKey} rows={countTextareaRows(inputText)}>{inputText}</textarea>
+                ) : (
+                  <input class="backoffice-field__input" id={inputId} name={field.contentKey} type="text" value={inputText} />
+                )}
+                {isChanged && (
+                  <p class="backoffice-field__default">
+                    {BACKOFFICE_CONTENT.defaultValueLabel}: {defaultText}
+                  </p>
+                )}
+              </div>
+            );
+          })}
+        </fieldset>
+      ))
+    }
+
+    <div class="backoffice-form__actions">
+      <button class="button" type="submit">{BACKOFFICE_CONTENT.saveLabel}</button>
+    </div>
+  </form>
+</BackofficeLayout>

@@ -1,0 +1,21 @@
+---
+import '../styles/faq.css';
+import SubPageLayout from '../layouts/SubPageLayout.astro';
+import ContentBlocks from '../components/ContentBlocks.astro';
+import { FAQ_CONTENT, FAQ_ITEMS } from '../config/faqContent';
+---
+
+<SubPageLayout title={FAQ_CONTENT.pageHeading} intro={FAQ_CONTENT.intro} bannerKey="faq">
+  <div class="faq-list">
+    {
+      FAQ_ITEMS.map((faqItem) => (
+        <details class="faq-item">
+          <summary class="faq-item__question">{faqItem.question}</summary>
+          <div class="faq-item__answer">
+            <ContentBlocks blocks={faqItem.answerBlocks} />
+          </div>
+        </details>
+      ))
+    }
+  </div>
+</SubPageLayout>

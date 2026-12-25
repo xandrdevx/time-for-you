@@ -1,0 +1,55 @@
+---
+import { Image } from 'astro:assets';
+import { SHOP_CONTENT, SHOP_IMAGE_WIDTHS } from '../config/shopContent';
+import { findContentImage } from '../lib/contentImages';
+import { formatPrice } from '../lib/priceFormatting';
+import { buildShopProductPath } from '../lib/shopCatalog';
+import { buildSitePath } from '../lib/sitePaths';
+import type { ShopProduct } from '../types/contentTypes';
+
+// Product card in a webshop category grid. Styles: `src/styles/webshop.css` (imported by the shop pages).
+interface Props {
+  product: ShopProduct;
+}
+
+const { product } = Astro.props;
+const image = findContentImage(product.imagePath);
+const productPath = buildSitePath(buildShopProductPath(product.slug));
+---
+
+<li class="shop-card">
+  <article class="shop-card__article">
+    {
+      image && (
+        <a class="shop-card__image-link" href={productPath} tabindex="-1" aria-hidden="true">
+          <Image
+            class="shop-card__image"
+            src={image}
+            alt=""
+            width={SHOP_IMAGE_WIDTHS.card}
+            height={SHOP_IMAGE_WIDTHS.card}
+            fit="contain"
+          />
+        </a>
+      )
+    }
+    <div class="shop-card__body">
+      <h2 class="shop-card__title">{product.name}</h2>
+      <p class="shop-card__price">
+        {formatPrice(product.priceInCents)}{' '}
+        <span class="shop-card__unit">{SHOP_CONTENT.pricePerUnitLabel}</span>
+      </p>
+      {
+        product.stockCount !== null && (
+          <p class="shop-card__stock">
+            {product.stockCount} {SHOP_CONTENT.stockLabel}
+          </p>
+        )
+      }
+      <a class="button shop-card__link" href={productPath}>
+        {SHOP_CONTENT.productDetailsLabel}
+        <span class="visually-hidden">: {product.name}</span>
+      </a>
+    </div>
+  </article>
+</li>

@@ -1,0 +1,219 @@
+/* Behandelingen: shared banner photo, then a grey band with a white panel holding the title and the treatment
+   cards, mirroring the Wie ben ik page. Each card is a photo with a teal fade (logo colour) that reveals more on hover. */
+
+.treatments {
+  padding: var(--space-5) var(--space-3);
+  background: var(--color-section-grey);
+}
+
+.treatments__panel {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: var(--space-4);
+  background: var(--color-white);
+}
+
+.treatments__intro {
+  margin-bottom: var(--space-5);
+  text-align: center;
+}
+
+.treatments__heading {
+  margin-bottom: var(--space-2);
+  font-size: clamp(1.75rem, 6vw, 2.75rem);
+  white-space: nowrap;
+}
+
+.treatments__subheading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1rem, 2.6vw, 1.25rem);
+  color: var(--color-text-soft);
+  white-space: nowrap;
+}
+
+.treatments__grid {
+  --treatments-columns: 1;
+
+  display: grid;
+  grid-template-columns: repeat(var(--treatments-columns), minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Treatment card: the photo fills the whole card and the title is always readable on a teal fade at the bottom.
+   On hover or keyboard focus the photo zooms in slightly, the teal fade deepens, and the summary and the
+   "Lees meer" button slide up. On touch screens (no hover) everything is visible from the start. */
+.treatment-card__article {
+  --treatment-card-ratio: 4 / 5;
+  --treatment-card-image-zoom: 1.06;
+  --treatment-card-transition: 0.45s ease;
+  --treatment-card-fade-strong: color-mix(in srgb, var(--block-teal-dark) 92%, transparent);
+  --treatment-card-fade-soft: color-mix(in srgb, var(--block-teal-dark) 45%, transparent);
+  --treatment-card-accent-width: 2.5rem;
+  --treatment-card-accent-width-active: 4.5rem;
+
+  position: relative;
+  container-type: inline-size; /* lets the title size follow the card width (cqi units) */
+  aspect-ratio: var(--treatment-card-ratio);
+  overflow: hidden;
+  border-radius: var(--radius-medium);
+  background: var(--block-teal);
+  box-shadow: var(--shadow-soft);
+}
+
+.treatment-card__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--treatment-card-transition);
+}
+
+.treatment-card__body {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--space-4);
+  background: linear-gradient(to top, var(--treatment-card-fade-strong), var(--treatment-card-fade-soft) 30%, transparent 60%);
+  color: var(--color-white);
+}
+
+/* Extra teal layer that fades in when the card is active, so the revealed text stays readable on any photo */
+.treatment-card__body::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--treatment-card-fade-strong) 25%, var(--treatment-card-fade-soft));
+  opacity: 0;
+  transition: opacity var(--treatment-card-transition);
+}
+
+/* Long Dutch titles ("Zwangerschapsmassage") must stay on one line: the size scales with the card width */
+.treatment-card__title {
+  position: relative;
+  margin: 0;
+  font-size: clamp(0.9rem, 6.25cqi, 1.5rem);
+  color: var(--color-white);
+  white-space: nowrap;
+}
+
+/* Short cream line under the title that grows when the card is active */
+.treatment-card__title::after {
+  content: '';
+  display: block;
+  width: var(--treatment-card-accent-width);
+  height: 2px;
+  margin-top: var(--space-2);
+  background: var(--block-cream);
+  transition: width var(--treatment-card-transition);
+}
+
+/* Collapsed by animating the grid row from 0fr to 1fr, so the height follows the content */
+.treatment-card__reveal {
+  position: relative;
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--treatment-card-transition),
+    opacity var(--treatment-card-transition);
+}
+
+.treatment-card__reveal-content {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.treatment-card__summary {
+  margin: var(--space-3) 0;
+  color: var(--block-text-on-dark);
+}
+
+/* Button on the left, price of the treatment on the right */
+.treatment-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.treatment-card__price {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.25rem, 8cqi, 1.75rem);
+  font-weight: 600;
+  color: var(--block-cream);
+  white-space: nowrap;
+}
+
+/* The whole card is clickable, not only the button */
+.treatment-card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.treatment-card__article:hover .treatment-card__image,
+.treatment-card__article:focus-within .treatment-card__image {
+  transform: scale(var(--treatment-card-image-zoom));
+}
+
+.treatment-card__article:hover .treatment-card__body::before,
+.treatment-card__article:focus-within .treatment-card__body::before {
+  opacity: 1;
+}
+
+.treatment-card__article:hover .treatment-card__title::after,
+.treatment-card__article:focus-within .treatment-card__title::after {
+  width: var(--treatment-card-accent-width-active);
+}
+
+.treatment-card__article:hover .treatment-card__reveal,
+.treatment-card__article:focus-within .treatment-card__reveal {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+/* Touch screens cannot hover: show the summary and the button straight away */
+@media (hover: none) {
+  .treatment-card__reveal {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .treatment-card__image,
+  .treatment-card__body::before,
+  .treatment-card__title::after,
+  .treatment-card__reveal {
+    transition: none;
+  }
+}
+
+@media (min-width: 48rem) {
+  .treatments {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .treatments__panel {
+    padding: var(--space-6);
+  }
+
+  .treatments__grid {
+    --treatments-columns: 2;
+  }
+}
+
+@media (min-width: 64rem) {
+  .treatments__grid {
+    --treatments-columns: 3;
+  }
+}

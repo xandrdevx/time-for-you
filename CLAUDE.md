@@ -27,8 +27,21 @@ Adjust these once the actual `package.json` scripts are in place:
 ```bash
 npm run dev       # local dev server
 npm run build     # production build
-npm run preview   # preview production build
+npm run preview   # preview production build (runs the Worker locally; the backoffice is closed here)
+npm run database:migrate:local    # create/update the local D1 database (needed once before `npm run dev`)
+npm run database:migrate:remote   # same for the live D1 database
+npm run cloudflare:types          # regenerate worker-configuration.d.ts after changing wrangler.jsonc
 ```
+
+## Backoffice
+
+- The site owner edits texts, treatment prices and shop prices/stock under `/admin` (`src/pages/admin`).
+- The content in `src/config` and `src/data` holds the defaults; D1 only stores what differs
+  (`content_overrides`, `shop_products`). `src/middleware.ts` applies the stored values before every render.
+- To make new content editable, add it to `src/lib/editableContent/editableContentRegistry.ts`.
+- Public pages stay prerendered, so a saved change is live after a rebuild (`DEPLOY_HOOK_URL`); in local
+  development it shows immediately.
+- In production `/admin` requires Cloudflare Access (`ACCESS_TEAM_DOMAIN`, `ACCESS_APPLICATION_AUDIENCE`).
 
 ## Architecture notes
 

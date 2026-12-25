@@ -1,0 +1,60 @@
+/* Shared sub-page shell (SubPageLayout): a grey band with a white panel holding the heading and the page
+   content, mirroring the Wie ben ik and Behandelingen pages. The page itself stays neutral. */
+
+.sub-page {
+  padding: var(--space-5) var(--space-3);
+  background: var(--color-section-grey);
+}
+
+.sub-page__panel {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: var(--space-4);
+  background: var(--color-white);
+}
+
+.sub-page__intro {
+  margin-bottom: var(--space-5);
+  text-align: center;
+}
+
+.sub-page__heading {
+  margin-bottom: var(--space-2);
+  font-size: clamp(1.75rem, 6vw, 2.75rem);
+}
+
+.sub-page__intro-text {
+  max-width: var(--reading-max-width);
+  margin: 0 auto;
+  font-family: var(--font-heading);
+  font-size: clamp(1rem, 2.6vw, 1.25rem);
+  color: var(--color-text-soft);
+}
+
+/* Small "back to ..." link above or below the content */
+.sub-page__back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-target-size);
+  color: var(--block-teal-dark);
+  font-weight: 600;
+}
+
+/* Row of buttons under the content */
+.sub-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: center;
+  margin-top: var(--space-5);
+}
+
+@media (min-width: 48rem) {
+  .sub-page {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .sub-page__panel {
+    padding: var(--space-6);
+  }
+}

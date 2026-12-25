@@ -1,0 +1,88 @@
+---
+import { Image } from 'astro:assets';
+import '../styles/gift-voucher.css';
+import SubPageLayout from '../layouts/SubPageLayout.astro';
+import FormField from '../components/FormField.astro';
+import {
+  GIFT_VOUCHER_CONTENT,
+  GIFT_VOUCHER_IMAGE,
+  GIFT_VOUCHER_MESSAGE_FIELD,
+  GIFT_VOUCHER_OPTIONS,
+  GIFT_VOUCHER_RECIPIENT_FIELDS,
+  GIFT_VOUCHER_SENDER_FIELDS,
+} from '../config/giftVoucherContent';
+import { CONTACT_PAGE } from '../config/siteConfig';
+import { findContentImage } from '../lib/contentImages';
+import { formatRoundPrice } from '../lib/priceFormatting';
+import { buildSitePath } from '../lib/sitePaths';
+
+const FORM_ID = 'gift-voucher';
+const CENTS_PER_EURO = 100;
+
+const voucherChoices = GIFT_VOUCHER_OPTIONS.map((option) => {
+  const amountInEuro = option.amountInCents / CENTS_PER_EURO;
+  const formattedAmount = formatRoundPrice(option.amountInCents);
+  const hasSessions = option.sessions.length > 0;
+  return {
+    amountInEuro,
+    label: hasSessions
+      ? `${formattedAmount}${GIFT_VOUCHER_CONTENT.sessionSeparator}${option.sessions.join(', ')}`
+      : formattedAmount,
+    image: findContentImage(
+      `${GIFT_VOUCHER_IMAGE.folder}/${GIFT_VOUCHER_IMAGE.fileNamePrefix}${amountInEuro}${GIFT_VOUCHER_IMAGE.fileExtension}`,
+    ),
+  };
+});
+---
+
+<SubPageLayout title={GIFT_VOUCHER_CONTENT.pageHeading} bannerKey="giftVoucher">
+  <!-- UI only for now: the cart and payment flow (Cloudflare Worker + D1) come in a later task. -->
+  <form class="gift-voucher" method="post" action="#">
+    <fieldset class="gift-voucher__choice">
+      <legend class="gift-voucher__legend">
+        {GIFT_VOUCHER_CONTENT.choiceLabel}
+        <span class="form-field__required" aria-hidden="true"> *</span>
+      </legend>
+      <p class="gift-voucher__note">
+        {GIFT_VOUCHER_CONTENT.choiceNote}{' '}
+        <a href={buildSitePath(CONTACT_PAGE.path)}>{GIFT_VOUCHER_CONTENT.choiceNoteLinkLabel}</a>
+      </p>
+      <div class="gift-voucher__options">
+        {
+          voucherChoices.map((choice, choiceIndex) => (
+            <label class="gift-voucher__option">
+              {choice.image && (
+                <Image
+                  class="gift-voucher__image"
+                  src={choice.image}
+                  alt=""
+                  width={GIFT_VOUCHER_IMAGE.width}
+                />
+              )}
+              <span class="gift-voucher__option-label">
+                <input type="radio" name="amountInEuro" value={choice.amountInEuro} required={choiceIndex === 0} />
+                <span>{choice.label}</span>
+              </span>
+            </label>
+          ))
+        }
+      </div>
+    </fieldset>
+
+    <div class="gift-voucher__details">
+      <FormField field={GIFT_VOUCHER_MESSAGE_FIELD} formId={FORM_ID} />
+
+      <fieldset class="gift-voucher__person">
+        <legend class="gift-voucher__legend">{GIFT_VOUCHER_CONTENT.senderHeading}</legend>
+        {GIFT_VOUCHER_SENDER_FIELDS.map((field) => <FormField field={field} formId={FORM_ID} />)}
+      </fieldset>
+
+      <fieldset class="gift-voucher__person">
+        <legend class="gift-voucher__legend">{GIFT_VOUCHER_CONTENT.recipientHeading}</legend>
+        {GIFT_VOUCHER_RECIPIENT_FIELDS.map((field) => <FormField field={field} formId={FORM_ID} />)}
+      </fieldset>
+
+      <button class="button gift-voucher__submit" type="submit">{GIFT_VOUCHER_CONTENT.submitLabel}</button>
+    </div>
+  </form>
+</SubPageLayout>

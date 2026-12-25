@@ -1,0 +1,72 @@
+---
+import '../styles/forms.css';
+import type { FormFieldDefinition } from '../types/formTypes';
+
+// One labelled form field, rendered from its definition in `src/config/`.
+interface Props {
+  field: FormFieldDefinition;
+  // Prefix for element ids, unique per form on the page
+  formId: string;
+}
+
+const { field, formId } = Astro.props;
+const fieldId = `${formId}-${field.name}`;
+const TEXTAREA_ROWS = 5;
+const isChoiceGroup = field.type === 'checkbox-group' || field.type === 'radio-group';
+const choiceInputType = field.type === 'radio-group' ? 'radio' : 'checkbox';
+---
+
+{
+  isChoiceGroup ? (
+    <fieldset class="form-field form-field--group">
+      <legend class="form-field__label">
+        {field.label}
+        {field.required && <span class="form-field__required" aria-hidden="true"> *</span>}
+      </legend>
+      {field.options?.map((option, optionIndex) => (
+        <label class="form-field__choice">
+          <input
+            type={choiceInputType}
+            name={field.name}
+            value={option}
+            required={field.required && field.type === 'radio-group' && optionIndex === 0}
+          />
+          <span>{option}</span>
+        </label>
+      ))}
+    </fieldset>
+  ) : (
+    <div class="form-field">
+      <label class="form-field__label" for={fieldId}>
+        {field.label}
+        {field.required && <span class="form-field__required" aria-hidden="true"> *</span>}
+      </label>
+      {field.type === 'textarea' && (
+        <textarea
+          class="form-field__control"
+          id={fieldId}
+          name={field.name}
+          rows={TEXTAREA_ROWS}
+          placeholder={field.placeholder}
+          required={field.required}
+        />
+      )}
+      {field.type === 'select' && (
+        <select class="form-field__control" id={fieldId} name={field.name} required={field.required}>
+          {field.options?.map((option) => <option value={option}>{option}</option>)}
+        </select>
+      )}
+      {field.type !== 'textarea' && field.type !== 'select' && (
+        <input
+          class="form-field__control"
+          id={fieldId}
+          name={field.name}
+          type={field.type}
+          placeholder={field.placeholder}
+          autocomplete={field.autocomplete}
+          required={field.required}
+        />
+      )}
+    </div>
+  )
+}
